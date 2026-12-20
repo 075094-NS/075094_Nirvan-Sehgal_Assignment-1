@@ -1,0 +1,48 @@
+collection,check,rule,type,count,examples
+members,Duplicate _id,_id unique,issue,0,
+members,"Duplicate person (same e-mail, case/space-insensitive)",one member per e-mail,issue,12,M0001 M0034 M0078 M0086 M0114
+members,E-mail missing or malformed,"lower-case, valid pattern",issue,6,M0151 M0152 M0153 M0154 M0155
+members,memberType not an allowed value,"in ['adult', 'senior', 'student']",issue,12,M0005 M0009 M0047 M0065 M0073
+members,status not an allowed value,"in ['active', 'suspended']",issue,0,
+members,phone wrong type (not text),string of 10 digits or null,issue,8,M0003 M0006 M0016 M0020 M0041
+members,phone not 10 digits,^[6-9][0-9]{9}$,issue,0,
+members,phone missing (null),allowed: member chose not to give a phone,info (valid missing),12,M0005 M0014 M0040 M0049 M0068
+members,joinDate not a proper date / non-ISO text,date type (YYYY-MM-DD),issue,15,M0008 M0022 M0026 M0038 M0044
+members,joinDate implausible,2015-01-01 <= joinDate <= snapshot,issue,0,
+members,name has extra spaces,"trimmed, single spaces",issue,4,M0037 M0039 M0061 M0075
+books,Duplicate _id,_id unique,issue,0,
+books,Duplicate title record (same ISBN),one record per ISBN,issue,6,B0009 B0012 B0048 B0201 B0202
+books,ISBN invalid,13 digits + valid check digit,issue,0,
+books,genre not an allowed value,one of 10 controlled genres,issue,14,B0006 B0007 B0017 B0019 B0040
+books,price wrong type (text),number (INR) or null,issue,10,B0033 B0041 B0067 B0082 B0099
+books,price negative,price >= 0,issue,1,B0122
+books,price missing (null),allowed: purchase price unknown,info (valid missing),0,
+books,price outlier (> Q3 + 3*IQR = 3190),"investigate, do not delete",info (investigated),1,B0137
+books,publishedYear implausible,1450 <= year <= 2025,issue,1,B0148
+books,title has extra spaces,"trimmed, single spaces",issue,6,B0062 B0098 B0126 B0146 B0152
+books,authors array empty,at least 1 author,issue,0,
+books,copies array empty,at least 1 copy,issue,0,
+books,copyId used by more than one copy,copyId unique library-wide,issue,0,
+books,copyId does not start with its book _id,copyId = <bookId>-C<n>,issue,0,
+loans,Duplicate _id,_id unique,issue,0,
+loans,Duplicate loan (same member + copy + issueDate),one loan per key,issue,20,L01109 L01102 L00243 L01108 L01103
+loans,memberId has no matching member,reference must exist,issue,13,L00046 L01059 L00989 L00990 L00358
+loans,bookId has no matching book,reference must exist,issue,4,L00889 L00153 L00680 L00422
+loans,copyId not a copy of bookId,copy embedded in referenced book,issue,0,
+loans,issueDate not a proper date / non-ISO text,date type (YYYY-MM-DD),issue,40,L00832 L00674 L00881 L00662 L00015
+loans,returnDate not a proper date / non-ISO text,date type (YYYY-MM-DD),issue,20,L00530 L00681 L00030 L00589 L00655
+loans,dueDate missing,required (derivable from policy),issue,5,L00548 L00370 L00371 L00988 L00484
+loans,returnDate missing (null),allowed: book not returned by snapshot,info (valid missing),376,L00832 L00783 L01025 L00581 L00969
+loans,issueDate outside study period,2025-01-01 .. 2025-06-30,issue,0,
+loans,dueDate disagrees with policy,issue + 14 + 7 x renewals,issue,0,
+loans,returnDate before issueDate,returnDate >= issueDate,issue,4,L00605 L00013 L00767 L00282
+loans,  ...of which retained with qualityFlag,"flagged, excluded from duration analysis",info (flagged),0,
+loans,returnDate after snapshot,returnDate <= 2025-07-01,issue,0,
+loans,renewals more than allowed,0..2,issue,0,
+loans,status not an allowed value,"in ['on_loan', 'overdue', 'returned']",issue,30,L00452 L00967 L00518 L00105 L00128
+loans,status contradicts dates,returned <=> returnDate present; overdue <=> due < snapshot,issue,5,L00152 L00181 L00393 L00124 L00221
+loans,fine wrong type (text),number (INR),issue,10,L00231 L00753 L00430 L00135 L00448
+loans,fine negative,fine >= 0,issue,3,L00303 L00121 L00343
+loans,fine disagrees with policy,INR 5 x days late (0 if not returned),issue,7,L00185 L00427 L00570 L00235 L00170
+loans,fine outlier (> INR 300),"investigate, do not delete",info (investigated),1,L00064
+loans,same copy on two overlapping loans,a copy can be lent to one member at a time,issue,10,L00609 L00787 L01015 L01106 L00730

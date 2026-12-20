@@ -1,0 +1,41 @@
+CHECK                                                       BEFORE   AFTER
+--------------------------------------------------------------------------
+M1 duplicate person (same e-mail, ignoring case/spaces)         12       0
+M2 e-mail malformed                                              6       0
+M3 memberType not allowed                                       12       0
+M4 phone not stored as text                                      8       0
+M5 phone missing (VALID: not given)                             12      12
+M6 joinDate not a date / non-ISO text                           15       0
+M7 name has extra spaces                                         4       0
+B1 duplicate ISBN                                                6       0
+B2 genre not allowed                                            14       0
+B3 price stored as text                                         10       0
+B4 price negative                                                1       0
+B5 price missing (VALID: unknown)                                0       1
+B6 price outlier > 3190 (INVESTIGATE)                            1       1
+B7 publishedYear in the future                                   1       0
+B8 title has extra spaces                                        6       0
+L1 duplicate loan (member + copy + issueDate)                   20       0
+L2 memberId with no matching member                             13       0
+L3 bookId with no matching book                                  4       0
+L4 copyId is not a copy of that book                             0       0
+L5 issueDate not a date / non-ISO text                          40       0
+L6 returnDate not a date / non-ISO text                         20       0
+L7 dueDate missing                                               5       0
+L8 status not allowed                                           30       0
+L9 fine stored as text                                          10       0
+L10 fine negative                                                3       0
+L11 returnDate missing (VALID: still on loan)                  376     368
+L12 more than 2 renewals                                         0       0
+L13 returnDate before issueDate (unflagged)                   n/a*       0
+L14 ...retained with qualityFlag (INFO)                       n/a*       4
+L15 issueDate outside Jan-Jun 2025                            n/a*       0
+L16 dueDate disagrees with policy                             n/a*       0
+L17 fine disagrees with policy (INR 5/day late)               n/a*       0
+L18 status contradicts dates                                  n/a*       0
+L19 same copy on two overlapping loans                        n/a*       0
+
+* n/a: needs real Date values, which only exist after cleaning; the same rule was
+  checked on the raw export in Python (outputs/validation_before.csv).
+VALID / INFO / INVESTIGATE rows are not errors: they document allowed missing values,
+flagged records and genuine outliers.

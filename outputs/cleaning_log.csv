@@ -1,0 +1,27 @@
+step,collection,issue,action,reason,records_affected,ids
+C01,members,name with leading/trailing/double spaces,trimmed and collapsed spaces,formatting only; meaning unchanged,4,M0037 M0039 M0061 M0075
+C02,members,e-mail with capitals or spaces,"trimmed, lower-cased",e-mail addresses are case-insensitive; needed for duplicate detection,6,M0151 M0152 M0153 M0154 M0155 M0156
+C03,members,memberType spelling/case variants,mapped to student/adult/senior,controlled vocabulary; mapping table in report,12,M0005 M0009 M0047 M0065 M0073 M0079 M0081 M0082 M0099 M0102 M0107 M0125
+C04,members,phone stored as number,converted to 10-character string,"phone is an identifier, not a quantity; keeps one type",8,M0003 M0006 M0016 M0020 M0041 M0050 M0076 M0116
+C05,members,"joinDate as DD/MM/YYYY or 'Mon DD, YYYY' text",parsed to a date (all dates now Date type),consistent date type for sorting/range queries,15,M0008 M0022 M0026 M0038 M0044 M0055 M0056 M0058 M0087 M0109 M0122 M0123 M0124 M0127 M0140
+C06,members,same person registered twice (same e-mail),merged into earliest registration; duplicate ids kept in formerIds,duplicates would double-count members; their loans are re-pointed in C15,6,M0151 M0152 M0153 M0154 M0155 M0156
+C07,books,title with extra spaces,trimmed and collapsed spaces,formatting only,6,B0062 B0098 B0126 B0146 B0152 B0202
+C08,books,genre spelling variants,mapped to controlled genre list,grouping by genre would otherwise split one genre into several,14,B0006 B0007 B0017 B0019 B0040 B0042 B0057 B0110 B0116 B0132 B0147 B0153 B0180 B0190
+C09,books,"price stored as text ('₹450', 'Rs. 450', '450')",converted to number (INR),numeric type needed for sums/averages,10,B0033 B0041 B0067 B0082 B0099 B0119 B0135 B0142 B0157 B0165
+C10,books,negative price,set to null + qualityFlag,true price unknown; guessing the sign would invent data,1,B0122
+C11,books,publishedYear in the future (2031),set to null + qualityFlag,impossible value; true year unknown,1,B0148
+C12,books,same title catalogued twice (same ISBN),merged: duplicate's copies moved into the original record and renumbered,one title = one document; physical copies are preserved,3,B0201 B0202 B0203
+C13,books,"price outlier B0137 (INR 18,500)",RETAINED (no change),"investigated: signed first edition; genuine high value, not an error",1,B0137
+C14,loans,memberId typed in lower case,upper-cased,ids are upper-case 'M0000',6,L00358 L00476 L00489 L00989 L00990 L01097
+C15,loans,loan points at a duplicate member id,re-pointed to the kept member (C06),keeps the loan and its history after the merge,33,L00277 L00280 L00333 L00346 L00380 L00449 L00451 L00456 L00457 L00470 L00490 L00497 L00504 L00524 L00527 L00535 L00553 L00586 L00615 L00622 L00636 L00683 L00702 L00765 L00821 L00923 L00938 L00978 L01026 L01057 L01058 L01078 L01087
+C16,loans,loan points at a duplicate book/copy id,re-pointed to merged book and renumbered copy (C12),keeps the loan after the merge,1,L00771
+C17,loans,issueDate/returnDate as DD/MM/YYYY or DD-MM-YYYY text,parsed to a date (all dates now Date type),consistent date type,60,L00015 L00018 L00030 L00038 L00073 L00077 L00079 L00104 L00169 L00204 L00213 L00230 L00240 L00244 L00248 L00268 L00278 L00309 L00316 L00331 L00344 L00354 L00384 L00417 L00462 L00487 L00492 L00519 L00526 L00530 L00554 L00572 L00589 L00610 L00613 L00628 L00640 L00648 L00655 L00658 L00662 L00674 L00679 L00681 L00689 L00711 L00725 L00735 L00742 L00790 L00797 L00819 L00832 L00878 L00881 L00895 L00924 L00958 L01010 L01022
+C18,loans,memberId or bookId with no matching document (broken reference),moved to loans_rejected (not deleted),cannot be repaired: no evidence which member/book was meant,11,L00041 L00046 L00147 L00153 L00422 L00520 L00680 L00849 L00889 L00982 L01059
+C19,loans,same loan entered twice (member + copy + issueDate),"kept the first (lowest _id), removed the repeat",a copy cannot be issued twice to the same member on one day,10,L01101 L01102 L01103 L01104 L01105 L01106 L01107 L01108 L01109 L01110
+C20,loans,dueDate missing,recomputed: issueDate + 14 + 7 x renewals,due date is fully determined by loan policy,5,L00370 L00371 L00484 L00548 L00988
+C21,loans,returnDate earlier than issueDate,RETAINED with qualityFlag 'return_before_issue',book was returned (so not deleted) but true date unknown; recorded fine kept; excluded from duration/fine-policy analysis,4,L00013 L00282 L00605 L00767
+C22,loans,"fine stored as text ('25', '₹25')",converted to number (INR),numeric type,10,L00135 L00231 L00247 L00430 L00436 L00448 L00471 L00688 L00753 L00868
+C23a,loans,negative fine,recomputed from policy (INR 5/day late),fine is fully determined by due and return dates,3,L00121 L00303 L00343
+C23b,loans,fine disagrees with policy,recomputed from policy (INR 5/day late),fine is fully determined by due and return dates,6,L00170 L00185 L00235 L00378 L00427 L00570
+C24a,loans,status spelling/case variants,normalised to returned/on_loan/overdue,controlled vocabulary,30,L00009 L00061 L00071 L00087 L00089 L00105 L00128 L00161 L00202 L00229 L00234 L00266 L00281 L00297 L00311 L00363 L00452 L00461 L00518 L00547 L00559 L00644 L00754 L00850 L00920 L00952 L00956 L00967 L01020 L01060
+C24b,loans,status contradicts dates (e.g. 'on_loan' but returnDate present),status re-derived from returnDate/dueDate,dates are the stronger evidence,5,L00124 L00152 L00181 L00221 L00393

@@ -1,0 +1,464 @@
+
+======================================================================
+Q1  Number of documents in each collection
+======================================================================
+{ members: 150, books: 200, loans: 1089, loans_rejected: 11 }
+
+======================================================================
+Q2  Student members living in Kothrud (name, e-mail, join date), A-Z
+======================================================================
+{
+  _id: 'M0147',
+  name: 'Aadhya Chavan',
+  email: 'aadhya.chavan9@example.com',
+  joinDate: 2023-03-24T00:00:00.000Z
+}
+{
+  _id: 'M0026',
+  name: 'Aditya Joshi',
+  email: 'aditya.joshi33@example.com',
+  joinDate: 2020-03-24T00:00:00.000Z
+}
+{
+  _id: 'M0110',
+  name: 'Diya Rao',
+  email: 'diya.rao17@example.com',
+  joinDate: 2021-05-13T00:00:00.000Z
+}
+{
+  _id: 'M0146',
+  name: 'Kavya Shaikh',
+  email: 'kavya.shaikh9@example.com',
+  joinDate: 2019-10-21T00:00:00.000Z
+}
+{
+  _id: 'M0116',
+  name: 'Meera Singh',
+  email: 'meera.singh61@example.com',
+  joinDate: 2020-05-09T00:00:00.000Z
+}
+{
+  _id: 'M0141',
+  name: 'Neha Gupta',
+  email: 'neha.gupta33@example.com',
+  joinDate: 2024-08-30T00:00:00.000Z
+}
+{
+  _id: 'M0011',
+  name: 'Priya Reddy',
+  email: 'priya.reddy82@example.com',
+  joinDate: 2024-12-16T00:00:00.000Z
+}
+{
+  _id: 'M0004',
+  name: 'Sai Kapoor',
+  email: 'sai.kapoor56@example.com',
+  joinDate: 2019-11-06T00:00:00.000Z
+}
+{
+  _id: 'M0106',
+  name: 'Sneha Kapoor',
+  email: 'sneha.kapoor10@example.com',
+  joinDate: 2019-12-19T00:00:00.000Z
+}
+{
+  _id: 'M0047',
+  name: 'Suresh Nair',
+  email: 'suresh.nair6@example.com',
+  joinDate: 2024-05-08T00:00:00.000Z
+}
+
+======================================================================
+Q3  Five newest Science Fiction books published after 2015
+======================================================================
+{ title: 'The Hidden Valley', publishedYear: 2024, price: 1100 }
+{ title: 'The Silent Lantern', publishedYear: 2024, price: 1050 }
+{ title: 'The Burning Orbit', publishedYear: 2021, price: 1370 }
+{ title: 'The Golden River', publishedYear: 2020, price: 340 }
+{ title: 'The Hidden Machine of Viman Nagar', publishedYear: 2019, price: 820 }
+
+======================================================================
+Q4  Members by phone availability (null = member chose not to give one)
+======================================================================
+{ withPhone: 138, withoutPhone: 12 }
+
+======================================================================
+Q5  Count of overdue loans, and the 5 that are most overdue
+======================================================================
+{
+  overdueCount: 53,
+  oldest: [
+    { _id: 'L00079', memberId: 'M0114', copyId: 'B0042-C2', dueDate: 2025-02-22T00:00:00.000Z },
+    { _id: 'L00098', memberId: 'M0109', copyId: 'B0123-C2', dueDate: 2025-03-01T00:00:00.000Z },
+    { _id: 'L00105', memberId: 'M0102', copyId: 'B0005-C2', dueDate: 2025-03-04T00:00:00.000Z },
+    { _id: 'L00127', memberId: 'M0020', copyId: 'B0193-C1', dueDate: 2025-03-13T00:00:00.000Z },
+    { _id: 'L00187', memberId: 'M0080', copyId: 'B0078-C1', dueDate: 2025-04-03T00:00:00.000Z }
+  ]
+}
+
+======================================================================
+Q6  Distinct genres in the catalogue, and how many loans were returned late (fine > 0)
+======================================================================
+{
+  genres: [
+    'Biography',
+    'Children',
+    'Fiction',
+    'History',
+    'Mystery',
+    'Poetry',
+    'Science',
+    'Science Fiction',
+    'Self-Help',
+    'Technology'
+  ],
+  lateReturns: 158
+}
+
+======================================================================
+Q7  Books that have a WORN copy on shelf A1-A6 (only the matching copy shown)
+======================================================================
+{
+  _id: 'B0023',
+  title: 'The Endless Orbit',
+  copies: [ { copyId: 'B0023-C2', shelf: 'A5', condition: 'worn' } ]
+}
+{
+  _id: 'B0077',
+  title: 'The Northern Tide',
+  copies: [ { copyId: 'B0077-C3', shelf: 'A3', condition: 'worn' } ]
+}
+{
+  _id: 'B0078',
+  title: 'The Burning Tide',
+  copies: [ { copyId: 'B0078-C1', shelf: 'A6', condition: 'worn' } ]
+}
+{
+  _id: 'B0080',
+  title: 'The Last Promise of Baner',
+  copies: [ { copyId: 'B0080-C1', shelf: 'A3', condition: 'worn' } ]
+}
+{
+  _id: 'B0089',
+  title: 'The Quiet Valley',
+  copies: [ { copyId: 'B0089-C1', shelf: 'A2', condition: 'worn' } ]
+}
+{
+  _id: 'B0093',
+  title: 'The Lost Kingdom of Kothrud',
+  copies: [ { copyId: 'B0093-C1', shelf: 'A4', condition: 'worn' } ]
+}
+{
+  _id: 'B0118',
+  title: 'The Hollow Archive',
+  copies: [ { copyId: 'B0118-C1', shelf: 'A5', condition: 'worn' } ]
+}
+{
+  _id: 'B0122',
+  title: 'The Paper Archive',
+  copies: [ { copyId: 'B0122-C3', shelf: 'A5', condition: 'worn' } ]
+}
+{
+  _id: 'B0159',
+  title: 'The Winter Orbit',
+  copies: [ { copyId: 'B0159-C1', shelf: 'A4', condition: 'worn' } ]
+}
+
+======================================================================
+Q8  Books written (or co-written) by "Joseph Joshi", newest first
+======================================================================
+{
+  title: 'The Broken Garden of Baner',
+  authors: [ { name: 'Joseph Joshi' } ],
+  publishedYear: 2021
+}
+{ title: 'The Quiet Archive', authors: [ { name: 'Joseph Joshi' } ], publishedYear: 2019 }
+{
+  title: 'The Hidden Harbour',
+  authors: [ { name: 'Joseph Joshi' }, { name: 'Zoya Das' } ],
+  publishedYear: 2018
+}
+{ title: 'The Broken Lantern', authors: [ { name: 'Joseph Joshi' } ], publishedYear: 2010 }
+{
+  title: 'The Crimson Orbit of Viman Nagar',
+  authors: [ { name: 'Joseph Joshi' }, { name: 'Aarav Nair' } ],
+  publishedYear: 2002
+}
+{
+  title: 'The Distant Promise of Baner',
+  authors: [ { name: 'Joseph Joshi' }, { name: 'Sneha Kulkarni' }, { name: 'Sneha Bhosale' } ],
+  publishedYear: 2002
+}
+{
+  title: 'The Forgotten Compass',
+  authors: [ { name: 'Sai Iyer' }, { name: 'Joseph Joshi' } ],
+  publishedYear: 2000
+}
+{ title: 'The Hidden Lantern', authors: [ { name: 'Joseph Joshi' } ], publishedYear: 1979 }
+{
+  title: 'The Hidden Harbour of Baner',
+  authors: [ { name: 'Sai Iyer' }, { name: 'Joseph Joshi' } ],
+  publishedYear: 1974
+}
+{
+  title: 'The Lost Harbour of Kharadi',
+  authors: [ { name: 'Joseph Joshi' } ],
+  publishedYear: 1972
+}
+{ title: 'The Burning Garden', authors: [ { name: 'Joseph Joshi' } ], publishedYear: 1960 }
+
+======================================================================
+Q9  Loans by status
+======================================================================
+{ _id: 'returned', loans: 721 }
+{ _id: 'on_loan', loans: 315 }
+{ _id: 'overdue', loans: 53 }
+
+======================================================================
+Q10 Books with 4 or more physical copies
+======================================================================
+{ _id: 'B0004', title: 'The Last Tide of Kharadi', copyCount: 4 }
+{ _id: 'B0012', title: 'The Quiet Monsoon', copyCount: 4 }
+{ _id: 'B0024', title: 'The Distant Promise', copyCount: 4 }
+{ _id: 'B0029', title: 'The Hidden Tide', copyCount: 4 }
+{ _id: 'B0041', title: 'The Burning Compass', copyCount: 4 }
+{ _id: 'B0043', title: 'The Hidden Market', copyCount: 4 }
+{ _id: 'B0044', title: 'The Quiet Machine', copyCount: 4 }
+{ _id: 'B0067', title: 'The Lost Tide of Shivajinagar', copyCount: 4 }
+{ _id: 'B0080', title: 'The Last Promise of Baner', copyCount: 4 }
+{ _id: 'B0095', title: 'The Last Letters', copyCount: 4 }
+{ _id: 'B0099', title: 'The Distant Archive', copyCount: 4 }
+{ _id: 'B0107', title: 'The Endless Kingdom of Baner', copyCount: 4 }
+{ _id: 'B0114', title: 'The Forgotten Garden', copyCount: 4 }
+{ _id: 'B0118', title: 'The Hollow Archive', copyCount: 4 }
+{ _id: 'B0122', title: 'The Paper Archive', copyCount: 4 }
+{ _id: 'B0154', title: 'The Broken Archive of Shivajinagar', copyCount: 4 }
+{ _id: 'B0158', title: 'The Broken Compass of Wakad', copyCount: 4 }
+{ _id: 'B0167', title: 'The Hidden Harbour', copyCount: 4 }
+{ _id: 'B0183', title: 'The Burning Letters of Hadapsar', copyCount: 4 }
+{ _id: 'B0185', title: 'The Paper Market', copyCount: 4 }
+{ _id: 'B0200', title: 'The Golden Lantern of Kharadi', copyCount: 4 }
+
+======================================================================
+R1  Overdue loans with WHO has the book and WHICH book (top 5 by due date)
+======================================================================
+{
+  _id: 'L00079',
+  copyId: 'B0042-C2',
+  dueDate: 2025-02-22T00:00:00.000Z,
+  member: 'Isha Pawar',
+  phone: '6059621879',
+  title: 'The Paper Monsoon of Hadapsar'
+}
+{
+  _id: 'L00098',
+  copyId: 'B0123-C2',
+  dueDate: 2025-03-01T00:00:00.000Z,
+  member: 'Suresh Iyer',
+  phone: '7179193150',
+  title: 'The Lost Machine of Wakad'
+}
+{
+  _id: 'L00105',
+  copyId: 'B0005-C2',
+  dueDate: 2025-03-04T00:00:00.000Z,
+  member: 'Reyansh Shaikh',
+  phone: '9251206700',
+  title: 'The Silent Archive'
+}
+{
+  _id: 'L00127',
+  copyId: 'B0193-C1',
+  dueDate: 2025-03-13T00:00:00.000Z,
+  member: 'Diya Iyer',
+  phone: '9542983786',
+  title: 'The Distant Valley of Aundh'
+}
+{
+  _id: 'L00187',
+  copyId: 'B0078-C1',
+  dueDate: 2025-04-03T00:00:00.000Z,
+  member: 'Aditya Reddy',
+  phone: null,
+  title: 'The Burning Tide'
+}
+
+======================================================================
+R2  Borrowing history of member M0034 (includes loans first recorded under duplicate id M0153)
+======================================================================
+{
+  _id: 'M0034',
+  name: 'Diya Bhosale',
+  formerIds: [ 'M0153' ],
+  loans: [
+    {
+      _id: 'L00049',
+      issueDate: 2025-01-25T00:00:00.000Z,
+      status: 'returned',
+      fine: 60,
+      title: 'The Silent Monsoon of Kothrud'
+    },
+    {
+      _id: 'L00160',
+      issueDate: 2025-03-10T00:00:00.000Z,
+      status: 'returned',
+      fine: 300,
+      title: 'The Northern Kingdom'
+    },
+    {
+      _id: 'L00228',
+      issueDate: 2025-03-31T00:00:00.000Z,
+      status: 'returned',
+      fine: 90,
+      title: 'The Golden Tide'
+    },
+    {
+      _id: 'L00333',
+      issueDate: 2025-04-24T00:00:00.000Z,
+      status: 'returned',
+      fine: 0,
+      title: 'The Winter Kingdom of Baner'
+    },
+    {
+      _id: 'L00524',
+      issueDate: 2025-05-26T00:00:00.000Z,
+      status: 'returned',
+      fine: 0,
+      title: 'The Distant Promise of Baner'
+    },
+    {
+      _id: 'L00535',
+      issueDate: 2025-05-28T00:00:00.000Z,
+      status: 'returned',
+      fine: 0,
+      title: 'The Northern Monsoon of Aundh'
+    },
+    {
+      _id: 'L01026',
+      issueDate: 2025-06-29T00:00:00.000Z,
+      status: 'on_loan',
+      fine: 0,
+      title: 'The Silent Tide'
+    },
+    {
+      _id: 'L01078',
+      issueDate: 2025-06-30T00:00:00.000Z,
+      status: 'on_loan',
+      fine: 0,
+      title: 'The Hidden Valley'
+    }
+  ],
+  totalLoans: 8,
+  totalFine: 450
+}
+
+======================================================================
+R3  Five most borrowed titles
+======================================================================
+{
+  _id: 'B0183',
+  timesBorrowed: 17,
+  title: 'The Burning Letters of Hadapsar',
+  genre: 'Self-Help'
+}
+{
+  _id: 'B0067',
+  timesBorrowed: 14,
+  title: 'The Lost Tide of Shivajinagar',
+  genre: 'Mystery'
+}
+{ _id: 'B0002', timesBorrowed: 13, title: 'The Winter Tide of Aundh', genre: 'Biography' }
+{ _id: 'B0051', timesBorrowed: 12, title: 'The Last Kingdom', genre: 'History' }
+{
+  _id: 'B0080',
+  timesBorrowed: 12,
+  title: 'The Last Promise of Baner',
+  genre: 'Science Fiction'
+}
+
+======================================================================
+R4  Loans, late returns and fines collected by member type
+======================================================================
+{ _id: 'student', loans: 459, lateReturns: 73, totalFineINR: 5040 }
+{ _id: 'adult', loans: 456, lateReturns: 65, totalFineINR: 4120 }
+{ _id: 'senior', loans: 174, lateReturns: 20, totalFineINR: 1355 }
+
+======================================================================
+R5  Active members with NO loans in the period
+======================================================================
+
+======================================================================
+R6  Availability of every copy of B0009 (embedded copies joined with open loans)
+======================================================================
+{
+  title: 'The Forgotten Market of Shivajinagar',
+  copyId: 'B0009-C1',
+  shelf: 'C3',
+  available: true
+}
+{
+  title: 'The Forgotten Market of Shivajinagar',
+  copyId: 'B0009-C2',
+  shelf: 'C5',
+  available: false,
+  onLoanTo: 'M0005'
+}
+
+======================================================================
+R7  Loans per genre
+======================================================================
+{ _id: 'Self-Help', loans: 142 }
+{ _id: 'Fiction', loans: 124 }
+{ _id: 'History', loans: 118 }
+{ _id: 'Science Fiction', loans: 116 }
+{ _id: 'Poetry', loans: 109 }
+{ _id: 'Science', loans: 109 }
+{ _id: 'Biography', loans: 106 }
+{ _id: 'Technology', loans: 92 }
+{ _id: 'Mystery', loans: 87 }
+{ _id: 'Children', loans: 86 }
+
+======================================================================
+R8  Loans retained with a quality flag, and loans rejected for broken references
+======================================================================
+{
+  flagged: [
+    {
+      _id: 'L00013',
+      issueDate: 2025-01-11T00:00:00.000Z,
+      returnDate: 2025-01-06T00:00:00.000Z,
+      qualityFlags: [ 'return_before_issue' ]
+    },
+    {
+      _id: 'L00282',
+      issueDate: 2025-04-15T00:00:00.000Z,
+      returnDate: 2025-04-11T00:00:00.000Z,
+      qualityFlags: [ 'return_before_issue' ]
+    },
+    {
+      _id: 'L00605',
+      issueDate: 2025-06-05T00:00:00.000Z,
+      returnDate: 2025-06-03T00:00:00.000Z,
+      qualityFlags: [ 'return_before_issue' ]
+    },
+    {
+      _id: 'L00767',
+      issueDate: 2025-06-18T00:00:00.000Z,
+      returnDate: 2025-06-16T00:00:00.000Z,
+      qualityFlags: [ 'return_before_issue' ]
+    }
+  ],
+  rejected: [
+    { _id: 'L00041', memberId: 'M0924', bookId: 'B0117', rejectReason: [ 'member_not_found' ] },
+    { _id: 'L00046', memberId: 'M0966', bookId: 'B0107', rejectReason: [ 'member_not_found' ] },
+    { _id: 'L00147', memberId: 'M0971', bookId: 'B0139', rejectReason: [ 'member_not_found' ] },
+    { _id: 'L00153', memberId: 'M0131', bookId: 'B0987', rejectReason: [ 'book_not_found' ] },
+    { _id: 'L00422', memberId: 'M0144', bookId: 'B0959', rejectReason: [ 'book_not_found' ] },
+    { _id: 'L00520', memberId: 'M0990', bookId: 'B0200', rejectReason: [ 'member_not_found' ] },
+    { _id: 'L00680', memberId: 'M0025', bookId: 'B0910', rejectReason: [ 'book_not_found' ] },
+    { _id: 'L00849', memberId: 'M0942', bookId: 'B0077', rejectReason: [ 'member_not_found' ] },
+    { _id: 'L00889', memberId: 'M0103', bookId: 'B0968', rejectReason: [ 'book_not_found' ] },
+    { _id: 'L00982', memberId: 'M0957', bookId: 'B0004', rejectReason: [ 'member_not_found' ] },
+    { _id: 'L01059', memberId: 'M0984', bookId: 'B0198', rejectReason: [ 'member_not_found' ] }
+  ]
+}

@@ -1,0 +1,7 @@
+members : raw 156 - merged duplicates 6 = clean 150
+books   : raw 203 - merged duplicates 3 = clean 200
+copies  : raw 406 = clean 406 (no copy lost in merge)
+loans   : raw 1110 - rejected 11 - duplicate entries 10 = clean 1089
+loans check: True
+fine total (clean, INR): 10515
+remaining issues after cleaning: 0

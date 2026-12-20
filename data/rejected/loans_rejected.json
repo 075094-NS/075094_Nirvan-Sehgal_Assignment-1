@@ -1,0 +1,233 @@
+[
+ {
+  "_id": "L00046",
+  "memberId": "M0966",
+  "bookId": "B0107",
+  "copyId": "B0107-C4",
+  "issueDate": {
+   "$date": "2025-01-24T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-02-07T00:00:00Z"
+  },
+  "returnDate": {
+   "$date": "2025-01-31T00:00:00Z"
+  },
+  "status": "returned",
+  "fine": 0,
+  "renewals": [],
+  "rejectReason": [
+   "member_not_found"
+  ]
+ },
+ {
+  "_id": "L01059",
+  "memberId": "M0984",
+  "bookId": "B0198",
+  "copyId": "B0198-C2",
+  "issueDate": {
+   "$date": "2025-06-29T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-07-13T00:00:00Z"
+  },
+  "returnDate": null,
+  "status": "on_loan",
+  "fine": 0,
+  "renewals": [],
+  "rejectReason": [
+   "member_not_found"
+  ]
+ },
+ {
+  "_id": "L00889",
+  "memberId": "M0103",
+  "bookId": "B0968",
+  "copyId": "B0161-C2",
+  "issueDate": {
+   "$date": "2025-06-24T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-07-08T00:00:00Z"
+  },
+  "returnDate": null,
+  "status": "on_loan",
+  "fine": 0,
+  "renewals": [],
+  "rejectReason": [
+   "book_not_found"
+  ]
+ },
+ {
+  "_id": "L00153",
+  "memberId": "M0131",
+  "bookId": "B0987",
+  "copyId": "B0180-C1",
+  "issueDate": {
+   "$date": "2025-03-08T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-03-22T00:00:00Z"
+  },
+  "returnDate": {
+   "$date": "2025-04-04T00:00:00Z"
+  },
+  "status": "returned",
+  "fine": 65,
+  "renewals": [],
+  "rejectReason": [
+   "book_not_found"
+  ]
+ },
+ {
+  "_id": "L00680",
+  "memberId": "M0025",
+  "bookId": "B0910",
+  "copyId": "B0081-C1",
+  "issueDate": {
+   "$date": "2025-06-11T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-07-02T00:00:00Z"
+  },
+  "returnDate": null,
+  "status": "on_loan",
+  "fine": 0,
+  "renewals": [
+   {
+    "renewedOn": {
+     "$date": "2025-06-22T00:00:00Z"
+    }
+   }
+  ],
+  "rejectReason": [
+   "book_not_found"
+  ]
+ },
+ {
+  "_id": "L00147",
+  "memberId": "M0971",
+  "bookId": "B0139",
+  "copyId": "B0139-C2",
+  "issueDate": {
+   "$date": "2025-03-06T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-03-27T00:00:00Z"
+  },
+  "returnDate": {
+   "$date": "2025-03-30T00:00:00Z"
+  },
+  "status": "returned",
+  "fine": 15,
+  "renewals": [
+   {
+    "renewedOn": {
+     "$date": "2025-03-19T00:00:00Z"
+    }
+   }
+  ],
+  "rejectReason": [
+   "member_not_found"
+  ]
+ },
+ {
+  "_id": "L00041",
+  "memberId": "M0924",
+  "bookId": "B0117",
+  "copyId": "B0117-C1",
+  "issueDate": {
+   "$date": "2025-01-20T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-02-03T00:00:00Z"
+  },
+  "returnDate": {
+   "$date": "2025-02-11T00:00:00Z"
+  },
+  "status": "returned",
+  "fine": 40,
+  "renewals": [],
+  "rejectReason": [
+   "member_not_found"
+  ]
+ },
+ {
+  "_id": "L00849",
+  "memberId": "M0942",
+  "bookId": "B0077",
+  "copyId": "B0077-C2",
+  "issueDate": {
+   "$date": "2025-06-23T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-07-07T00:00:00Z"
+  },
+  "returnDate": null,
+  "status": "on_loan",
+  "fine": 0,
+  "renewals": [],
+  "rejectReason": [
+   "member_not_found"
+  ]
+ },
+ {
+  "_id": "L00422",
+  "memberId": "M0144",
+  "bookId": "B0959",
+  "copyId": "B0082-C1",
+  "issueDate": {
+   "$date": "2025-05-11T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-05-25T00:00:00Z"
+  },
+  "returnDate": {
+   "$date": "2025-05-15T00:00:00Z"
+  },
+  "status": "returned",
+  "fine": 0,
+  "renewals": [],
+  "rejectReason": [
+   "book_not_found"
+  ]
+ },
+ {
+  "_id": "L00982",
+  "memberId": "M0957",
+  "bookId": "B0004",
+  "copyId": "B0004-C4",
+  "issueDate": {
+   "$date": "2025-06-28T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-07-12T00:00:00Z"
+  },
+  "returnDate": null,
+  "status": "on_loan",
+  "fine": 0,
+  "renewals": [],
+  "rejectReason": [
+   "member_not_found"
+  ]
+ },
+ {
+  "_id": "L00520",
+  "memberId": "M0990",
+  "bookId": "B0200",
+  "copyId": "B0200-C4",
+  "issueDate": {
+   "$date": "2025-05-25T00:00:00Z"
+  },
+  "dueDate": {
+   "$date": "2025-06-08T00:00:00Z"
+  },
+  "returnDate": null,
+  "status": "overdue",
+  "fine": 0,
+  "renewals": [],
+  "rejectReason": [
+   "member_not_found"
+  ]
+ }
+]

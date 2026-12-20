@@ -1,0 +1,5242 @@
+[
+ {
+  "_id": "B0001",
+  "isbn": "9789030726685",
+  "title": "The Golden Garden of Hadapsar",
+  "authors": [
+   {
+    "name": "Ishaan Kulkarni"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2015,
+  "price": 1300,
+  "copies": [
+   {
+    "copyId": "B0001-C1",
+    "shelf": "F1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0001-C2",
+    "shelf": "B6",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0002",
+  "isbn": "9785649449755",
+  "title": "The Winter Tide of Aundh",
+  "authors": [
+   {
+    "name": "Aarav Das"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2024,
+  "price": 280,
+  "copies": [
+   {
+    "copyId": "B0002-C1",
+    "shelf": "B4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0002-C2",
+    "shelf": "F6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0002-C3",
+    "shelf": "D5",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0003",
+  "isbn": "9787969210039",
+  "title": "The Broken Promise",
+  "authors": [
+   {
+    "name": "Aadhya Das"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 1977,
+  "price": 1470,
+  "copies": [
+   {
+    "copyId": "B0003-C1",
+    "shelf": "A3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0003-C2",
+    "shelf": "D6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0003-C3",
+    "shelf": "C5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0004",
+  "isbn": "9780985684440",
+  "title": "The Last Tide of Kharadi",
+  "authors": [
+   {
+    "name": "Rohan Nair"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2017,
+  "price": 260,
+  "copies": [
+   {
+    "copyId": "B0004-C1",
+    "shelf": "C2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0004-C2",
+    "shelf": "E5",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0004-C3",
+    "shelf": "F6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0004-C4",
+    "shelf": "F2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0005",
+  "isbn": "9780097068732",
+  "title": "The Silent Archive",
+  "authors": [
+   {
+    "name": "Gurpreet Chavan"
+   },
+   {
+    "name": "Gurpreet Menon"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2020,
+  "price": 590,
+  "copies": [
+   {
+    "copyId": "B0005-C1",
+    "shelf": "B2",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0005-C2",
+    "shelf": "A6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0005-C3",
+    "shelf": "C1",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0006",
+  "isbn": "9784334369156",
+  "title": "The Northern Kingdom",
+  "authors": [
+   {
+    "name": "Farhan Mehta"
+   }
+  ],
+  "genre": "Self Help",
+  "publishedYear": 2012,
+  "price": 1480,
+  "copies": [
+   {
+    "copyId": "B0006-C1",
+    "shelf": "E3",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0007",
+  "isbn": "9789604473571",
+  "title": "The Quiet Archive of Shivajinagar",
+  "authors": [
+   {
+    "name": "Ishaan Kulkarni"
+   }
+  ],
+  "genre": "children's",
+  "publishedYear": 2015,
+  "price": 510,
+  "copies": [
+   {
+    "copyId": "B0007-C1",
+    "shelf": "C2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0008",
+  "isbn": "9788569884248",
+  "title": "The Hollow Market",
+  "authors": [
+   {
+    "name": "Reyansh Fernandes"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2024,
+  "price": 1310,
+  "copies": [
+   {
+    "copyId": "B0008-C1",
+    "shelf": "B2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0009",
+  "isbn": "9782561043801",
+  "title": "The Forgotten Market of Shivajinagar",
+  "authors": [
+   {
+    "name": "Vivaan Kapoor"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2020,
+  "price": 1500,
+  "copies": [
+   {
+    "copyId": "B0009-C1",
+    "shelf": "C3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0010",
+  "isbn": "9787772452299",
+  "title": "The Silent Valley",
+  "authors": [
+   {
+    "name": "Tanvi Kulkarni"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 1984,
+  "price": 590,
+  "copies": [
+   {
+    "copyId": "B0010-C1",
+    "shelf": "F1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0010-C2",
+    "shelf": "A2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0011",
+  "isbn": "9785486796258",
+  "title": "The Golden Monsoon of Hadapsar",
+  "authors": [
+   {
+    "name": "Kavya Joshi"
+   },
+   {
+    "name": "Kavya Deshpande"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2000,
+  "price": 500,
+  "copies": [
+   {
+    "copyId": "B0011-C1",
+    "shelf": "C5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0012",
+  "isbn": "9782921880763",
+  "title": "The Quiet Monsoon",
+  "authors": [
+   {
+    "name": "Suresh Bhosale"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2000,
+  "price": 760,
+  "copies": [
+   {
+    "copyId": "B0012-C1",
+    "shelf": "E4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0012-C2",
+    "shelf": "F1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0012-C3",
+    "shelf": "E2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0013",
+  "isbn": "9789975102001",
+  "title": "The Broken Archive",
+  "authors": [
+   {
+    "name": "Neha Sharma"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2020,
+  "price": 700,
+  "copies": [
+   {
+    "copyId": "B0013-C1",
+    "shelf": "C2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0013-C2",
+    "shelf": "A4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0014",
+  "isbn": "9784355650813",
+  "title": "The Paper Promise of Hadapsar",
+  "authors": [
+   {
+    "name": "Tanvi Kulkarni"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2019,
+  "price": 1200,
+  "copies": [
+   {
+    "copyId": "B0014-C1",
+    "shelf": "F6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0015",
+  "isbn": "9784525002855",
+  "title": "The Silent Orbit",
+  "authors": [
+   {
+    "name": "Vivaan Kulkarni"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2009,
+  "price": 960,
+  "copies": [
+   {
+    "copyId": "B0015-C1",
+    "shelf": "A6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0015-C2",
+    "shelf": "A2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0016",
+  "isbn": "9788178682839",
+  "title": "The Hidden Orbit of Wakad",
+  "authors": [
+   {
+    "name": "Diya Pawar"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2000,
+  "price": 730,
+  "copies": [
+   {
+    "copyId": "B0016-C1",
+    "shelf": "B6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0017",
+  "isbn": "9782183324067",
+  "title": "The Hidden Monsoon",
+  "authors": [
+   {
+    "name": "Gurpreet Kapoor"
+   }
+  ],
+  "genre": "Mystery/Thriller",
+  "publishedYear": 2002,
+  "price": 1010,
+  "copies": [
+   {
+    "copyId": "B0017-C1",
+    "shelf": "B2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0018",
+  "isbn": "9786641552252",
+  "title": "The Hollow Lantern",
+  "authors": [
+   {
+    "name": "Joseph Kapoor"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2001,
+  "price": 1310,
+  "copies": [
+   {
+    "copyId": "B0018-C1",
+    "shelf": "F3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0018-C2",
+    "shelf": "E1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0019",
+  "isbn": "9786821693171",
+  "title": "The Lost Harbour of Kharadi",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Kids",
+  "publishedYear": 1972,
+  "price": 1490,
+  "copies": [
+   {
+    "copyId": "B0019-C1",
+    "shelf": "A6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0019-C2",
+    "shelf": "E2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0020",
+  "isbn": "9787749037627",
+  "title": "The Golden Tide of Kothrud",
+  "authors": [
+   {
+    "name": "Lakshmi Shaikh"
+   },
+   {
+    "name": "Rohan Nair"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2014,
+  "price": 930,
+  "copies": [
+   {
+    "copyId": "B0020-C1",
+    "shelf": "E6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0021",
+  "isbn": "9783454434973",
+  "title": "The Northern Market",
+  "authors": [
+   {
+    "name": "Ananya Bhosale"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2021,
+  "price": 540,
+  "copies": [
+   {
+    "copyId": "B0021-C1",
+    "shelf": "A5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0021-C2",
+    "shelf": "A1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0021-C3",
+    "shelf": "F4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0022",
+  "isbn": "9784490024722",
+  "title": "The Quiet Tide of Viman Nagar",
+  "authors": [
+   {
+    "name": "Maria Reddy"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2022,
+  "price": 300,
+  "copies": [
+   {
+    "copyId": "B0022-C1",
+    "shelf": "A1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0022-C2",
+    "shelf": "F5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0022-C3",
+    "shelf": "F1",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0023",
+  "isbn": "9788469391358",
+  "title": "The Endless Orbit",
+  "authors": [
+   {
+    "name": "Ishaan Joshi"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 1961,
+  "price": 1080,
+  "copies": [
+   {
+    "copyId": "B0023-C1",
+    "shelf": "E1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0023-C2",
+    "shelf": "A5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0023-C3",
+    "shelf": "C6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0024",
+  "isbn": "9784752980728",
+  "title": "The Distant Promise",
+  "authors": [
+   {
+    "name": "Lakshmi Pawar"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 1982,
+  "price": 1240,
+  "copies": [
+   {
+    "copyId": "B0024-C1",
+    "shelf": "A3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0024-C2",
+    "shelf": "D1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0024-C3",
+    "shelf": "F6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0024-C4",
+    "shelf": "A3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0025",
+  "isbn": "9782992485652",
+  "title": "The Northern Machine",
+  "authors": [
+   {
+    "name": "Gurpreet Chavan"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2000,
+  "price": 160,
+  "copies": [
+   {
+    "copyId": "B0025-C1",
+    "shelf": "B1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0025-C2",
+    "shelf": "D3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0025-C3",
+    "shelf": "A3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0026",
+  "isbn": "9784809529184",
+  "title": "The Golden Lantern of Baner",
+  "authors": [
+   {
+    "name": "Suresh Bhosale"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2010,
+  "price": 1000,
+  "copies": [
+   {
+    "copyId": "B0026-C1",
+    "shelf": "A3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0027",
+  "isbn": "9788455306359",
+  "title": "The Hidden Lantern",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 1979,
+  "price": 780,
+  "copies": [
+   {
+    "copyId": "B0027-C1",
+    "shelf": "C3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0027-C2",
+    "shelf": "B6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0028",
+  "isbn": "9785018589488",
+  "title": "The Silent Tide",
+  "authors": [
+   {
+    "name": "Joseph Kapoor"
+   },
+   {
+    "name": "Zoya Das"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2018,
+  "price": 580,
+  "copies": [
+   {
+    "copyId": "B0028-C1",
+    "shelf": "B4",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0029",
+  "isbn": "9781667819556",
+  "title": "The Hidden Tide",
+  "authors": [
+   {
+    "name": "Aadhya Nair"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2003,
+  "price": 760,
+  "copies": [
+   {
+    "copyId": "B0029-C1",
+    "shelf": "F4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0029-C2",
+    "shelf": "A5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0029-C3",
+    "shelf": "A6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0029-C4",
+    "shelf": "E6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0030",
+  "isbn": "9780561353791",
+  "title": "The Crimson Promise of Kothrud",
+  "authors": [
+   {
+    "name": "Gurpreet Kapoor"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2005,
+  "price": 1270,
+  "copies": [
+   {
+    "copyId": "B0030-C1",
+    "shelf": "D2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0031",
+  "isbn": "9785885040952",
+  "title": "The Winter Kingdom of Baner",
+  "authors": [
+   {
+    "name": "Saanvi Bhosale"
+   },
+   {
+    "name": "Diya Kulkarni"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2013,
+  "price": 440,
+  "copies": [
+   {
+    "copyId": "B0031-C1",
+    "shelf": "A5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0031-C2",
+    "shelf": "A3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0032",
+  "isbn": "9786118060129",
+  "title": "The Crimson Harbour",
+  "authors": [
+   {
+    "name": "Kavya Das"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 1981,
+  "price": 260,
+  "copies": [
+   {
+    "copyId": "B0032-C1",
+    "shelf": "B1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0032-C2",
+    "shelf": "F4",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0033",
+  "isbn": "9787926021302",
+  "title": "The Winter Market",
+  "authors": [
+   {
+    "name": "Vivaan Kulkarni"
+   },
+   {
+    "name": "Lakshmi Shaikh"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2005,
+  "price": "Rs. 630",
+  "copies": [
+   {
+    "copyId": "B0033-C1",
+    "shelf": "A1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0034",
+  "isbn": "9782026195199",
+  "title": "The Crimson Monsoon",
+  "authors": [
+   {
+    "name": "Kavya Deshpande"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 1984,
+  "price": 1420,
+  "copies": [
+   {
+    "copyId": "B0034-C1",
+    "shelf": "F3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0035",
+  "isbn": "9782308500642",
+  "title": "The Forgotten Compass",
+  "authors": [
+   {
+    "name": "Sai Iyer"
+   },
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2000,
+  "price": 970,
+  "copies": [
+   {
+    "copyId": "B0035-C1",
+    "shelf": "D3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0036",
+  "isbn": "9789727897285",
+  "title": "The Broken Lantern",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2010,
+  "price": 430,
+  "copies": [
+   {
+    "copyId": "B0036-C1",
+    "shelf": "A2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0037",
+  "isbn": "9784595996443",
+  "title": "The Broken Garden of Kharadi",
+  "authors": [
+   {
+    "name": "Sneha Fernandes"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2022,
+  "price": 1140,
+  "copies": [
+   {
+    "copyId": "B0037-C1",
+    "shelf": "D6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0038",
+  "isbn": "9784827186499",
+  "title": "The Forgotten Compass of Kothrud",
+  "authors": [
+   {
+    "name": "Reyansh Bhosale"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 1950,
+  "price": 1050,
+  "copies": [
+   {
+    "copyId": "B0038-C1",
+    "shelf": "A1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0038-C2",
+    "shelf": "A2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0038-C3",
+    "shelf": "C4",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0039",
+  "isbn": "9789130415144",
+  "title": "The Burning Garden",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 1960,
+  "price": 480,
+  "copies": [
+   {
+    "copyId": "B0039-C1",
+    "shelf": "D6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0039-C2",
+    "shelf": "B6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0039-C3",
+    "shelf": "F1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0040",
+  "isbn": "9787833182813",
+  "title": "The Distant Orbit",
+  "authors": [
+   {
+    "name": "Suresh Bhosale"
+   }
+  ],
+  "genre": "SciFi",
+  "publishedYear": 2004,
+  "price": 370,
+  "copies": [
+   {
+    "copyId": "B0040-C1",
+    "shelf": "B6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0040-C2",
+    "shelf": "B2",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0041",
+  "isbn": "9788568456873",
+  "title": "The Burning Compass",
+  "authors": [
+   {
+    "name": "Aarav Das"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2004,
+  "price": "₹460",
+  "copies": [
+   {
+    "copyId": "B0041-C1",
+    "shelf": "B1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0041-C2",
+    "shelf": "B2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0041-C3",
+    "shelf": "B5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0041-C4",
+    "shelf": "A1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0042",
+  "isbn": "9780485663013",
+  "title": "The Paper Monsoon of Hadapsar",
+  "authors": [
+   {
+    "name": "Diya Patil"
+   }
+  ],
+  "genre": "Sci-Fi",
+  "publishedYear": 1971,
+  "price": 770,
+  "copies": [
+   {
+    "copyId": "B0042-C1",
+    "shelf": "D1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0042-C2",
+    "shelf": "B5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0042-C3",
+    "shelf": "A2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0043",
+  "isbn": "9781747911262",
+  "title": "The Hidden Market",
+  "authors": [
+   {
+    "name": "Riya Kapoor"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2012,
+  "price": 1140,
+  "copies": [
+   {
+    "copyId": "B0043-C1",
+    "shelf": "E4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0043-C2",
+    "shelf": "E3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0043-C3",
+    "shelf": "C1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0043-C4",
+    "shelf": "A4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0044",
+  "isbn": "9781949620047",
+  "title": "The Quiet Machine",
+  "authors": [
+   {
+    "name": "Suresh Deshpande"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2018,
+  "price": 1210,
+  "copies": [
+   {
+    "copyId": "B0044-C1",
+    "shelf": "D6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0044-C2",
+    "shelf": "A1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0044-C3",
+    "shelf": "B4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0044-C4",
+    "shelf": "D4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0045",
+  "isbn": "9787791604709",
+  "title": "The Golden Tide",
+  "authors": [
+   {
+    "name": "Vivaan Kulkarni"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2004,
+  "price": 1150,
+  "copies": [
+   {
+    "copyId": "B0045-C1",
+    "shelf": "C5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0045-C2",
+    "shelf": "F3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0046",
+  "isbn": "9788443072389",
+  "title": "The Distant Garden of Kothrud",
+  "authors": [
+   {
+    "name": "Rahul Pawar"
+   },
+   {
+    "name": "Sai Chavan"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2009,
+  "price": 1480,
+  "copies": [
+   {
+    "copyId": "B0046-C1",
+    "shelf": "A3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0047",
+  "isbn": "9782524741904",
+  "title": "The Lost Letters",
+  "authors": [
+   {
+    "name": "Gurpreet Chavan"
+   },
+   {
+    "name": "Aadhya Das"
+   },
+   {
+    "name": "Sai Reddy"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2011,
+  "price": 370,
+  "copies": [
+   {
+    "copyId": "B0047-C1",
+    "shelf": "D2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0047-C2",
+    "shelf": "B3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0047-C3",
+    "shelf": "E4",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0048",
+  "isbn": "9785444754399",
+  "title": "The Hidden Lantern of Aundh",
+  "authors": [
+   {
+    "name": "Reyansh Fernandes"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 1987,
+  "price": 1210,
+  "copies": [
+   {
+    "copyId": "B0048-C1",
+    "shelf": "F4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0049",
+  "isbn": "9784013688073",
+  "title": "The Broken Orbit",
+  "authors": [
+   {
+    "name": "Gurpreet Kapoor"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 1980,
+  "price": 1100,
+  "copies": [
+   {
+    "copyId": "B0049-C1",
+    "shelf": "E1",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0049-C2",
+    "shelf": "D1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0050",
+  "isbn": "9785784412331",
+  "title": "The Lost Kingdom of Wakad",
+  "authors": [
+   {
+    "name": "Vivaan Shaikh"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2019,
+  "price": 640,
+  "copies": [
+   {
+    "copyId": "B0050-C1",
+    "shelf": "E2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0050-C2",
+    "shelf": "C5",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0050-C3",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0051",
+  "isbn": "9788327012012",
+  "title": "The Last Kingdom",
+  "authors": [
+   {
+    "name": "Gurpreet Chavan"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2020,
+  "price": 240,
+  "copies": [
+   {
+    "copyId": "B0051-C1",
+    "shelf": "D2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0051-C2",
+    "shelf": "C3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0052",
+  "isbn": "9784126783894",
+  "title": "The Winter Monsoon of Baner",
+  "authors": [
+   {
+    "name": "Ishaan Kulkarni"
+   },
+   {
+    "name": "Reyansh Bhosale"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2013,
+  "price": 660,
+  "copies": [
+   {
+    "copyId": "B0052-C1",
+    "shelf": "A2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0053",
+  "isbn": "9783316926820",
+  "title": "The Forgotten Monsoon",
+  "authors": [
+   {
+    "name": "Sneha Bhosale"
+   },
+   {
+    "name": "Reyansh Bhosale"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 1989,
+  "price": 190,
+  "copies": [
+   {
+    "copyId": "B0053-C1",
+    "shelf": "A2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0053-C2",
+    "shelf": "A6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0053-C3",
+    "shelf": "C3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0054",
+  "isbn": "9788381112765",
+  "title": "The Northern Kingdom of Aundh",
+  "authors": [
+   {
+    "name": "Saanvi Mehta"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2018,
+  "price": 640,
+  "copies": [
+   {
+    "copyId": "B0054-C1",
+    "shelf": "C6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0055",
+  "isbn": "9786780375255",
+  "title": "The Distant Letters",
+  "authors": [
+   {
+    "name": "Sai Chavan"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 1987,
+  "price": 830,
+  "copies": [
+   {
+    "copyId": "B0055-C1",
+    "shelf": "C1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0055-C2",
+    "shelf": "C6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0056",
+  "isbn": "9786356563673",
+  "title": "The Lost Market",
+  "authors": [
+   {
+    "name": "Gurpreet Menon"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2007,
+  "price": 850,
+  "copies": [
+   {
+    "copyId": "B0056-C1",
+    "shelf": "A6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0056-C2",
+    "shelf": "E6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0056-C3",
+    "shelf": "C1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0057",
+  "isbn": "9781035481903",
+  "title": "The Northern Letters of Kharadi",
+  "authors": [
+   {
+    "name": "Lakshmi Kapoor"
+   }
+  ],
+  "genre": "Mystery/Thriller",
+  "publishedYear": 2017,
+  "price": 1250,
+  "copies": [
+   {
+    "copyId": "B0057-C1",
+    "shelf": "E2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0058",
+  "isbn": "9781383102550",
+  "title": "The Last Compass of Kothrud",
+  "authors": [
+   {
+    "name": "Maria Mehta"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2009,
+  "price": 840,
+  "copies": [
+   {
+    "copyId": "B0058-C1",
+    "shelf": "F6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0059",
+  "isbn": "9780187689731",
+  "title": "The Endless Compass",
+  "authors": [
+   {
+    "name": "Krishna Gupta"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2013,
+  "price": 310,
+  "copies": [
+   {
+    "copyId": "B0059-C1",
+    "shelf": "D5",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0059-C2",
+    "shelf": "D6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0060",
+  "isbn": "9786796462734",
+  "title": "The Northern Letters",
+  "authors": [
+   {
+    "name": "Riya Gupta"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 1985,
+  "price": 590,
+  "copies": [
+   {
+    "copyId": "B0060-C1",
+    "shelf": "A6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0061",
+  "isbn": "9789129773088",
+  "title": "The Burning Market",
+  "authors": [
+   {
+    "name": "Zoya Pawar"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2005,
+  "price": 280,
+  "copies": [
+   {
+    "copyId": "B0061-C1",
+    "shelf": "C6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0061-C2",
+    "shelf": "E3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0062",
+  "isbn": "9787975456827",
+  "title": "The  Last Harbour  ",
+  "authors": [
+   {
+    "name": "Kavya Patil"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2024,
+  "price": 1040,
+  "copies": [
+   {
+    "copyId": "B0062-C1",
+    "shelf": "A1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0062-C2",
+    "shelf": "C3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0063",
+  "isbn": "9782071921910",
+  "title": "The Hollow Letters",
+  "authors": [
+   {
+    "name": "Diya Kulkarni"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 1957,
+  "price": 1340,
+  "copies": [
+   {
+    "copyId": "B0063-C1",
+    "shelf": "C3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0063-C2",
+    "shelf": "F5",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0064",
+  "isbn": "9781164155751",
+  "title": "The Winter Lantern",
+  "authors": [
+   {
+    "name": "Lakshmi Menon"
+   },
+   {
+    "name": "Sneha Kulkarni"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 1988,
+  "price": 250,
+  "copies": [
+   {
+    "copyId": "B0064-C1",
+    "shelf": "F1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0065",
+  "isbn": "9785852736963",
+  "title": "The Northern Compass",
+  "authors": [
+   {
+    "name": "Sneha Bhosale"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2018,
+  "price": 1490,
+  "copies": [
+   {
+    "copyId": "B0065-C1",
+    "shelf": "F3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0065-C2",
+    "shelf": "C5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0066",
+  "isbn": "9789391728496",
+  "title": "The Quiet Signal",
+  "authors": [
+   {
+    "name": "Vivaan Shaikh"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2010,
+  "price": 1160,
+  "copies": [
+   {
+    "copyId": "B0066-C1",
+    "shelf": "E4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0066-C2",
+    "shelf": "B5",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0066-C3",
+    "shelf": "A3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0067",
+  "isbn": "9780876621417",
+  "title": "The Lost Tide of Shivajinagar",
+  "authors": [
+   {
+    "name": "Lakshmi Menon"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 1957,
+  "price": "750",
+  "copies": [
+   {
+    "copyId": "B0067-C1",
+    "shelf": "D3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0067-C2",
+    "shelf": "F1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0067-C3",
+    "shelf": "C5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0067-C4",
+    "shelf": "D2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0068",
+  "isbn": "9783972754218",
+  "title": "The Northern Monsoon of Aundh",
+  "authors": [
+   {
+    "name": "Arjun Gupta"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2007,
+  "price": 880,
+  "copies": [
+   {
+    "copyId": "B0068-C1",
+    "shelf": "A6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0068-C2",
+    "shelf": "F5",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0069",
+  "isbn": "9782737004919",
+  "title": "The Hollow Promise",
+  "authors": [
+   {
+    "name": "Isha Sharma"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2003,
+  "price": 270,
+  "copies": [
+   {
+    "copyId": "B0069-C1",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0070",
+  "isbn": "9787021710446",
+  "title": "The Lost Archive of Hadapsar",
+  "authors": [
+   {
+    "name": "Neha Pawar"
+   },
+   {
+    "name": "Diya Kulkarni"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2023,
+  "price": 720,
+  "copies": [
+   {
+    "copyId": "B0070-C1",
+    "shelf": "A2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0070-C2",
+    "shelf": "F4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0070-C3",
+    "shelf": "F2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0071",
+  "isbn": "9786249003835",
+  "title": "The Distant Garden",
+  "authors": [
+   {
+    "name": "Rohan Sharma"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2016,
+  "price": 330,
+  "copies": [
+   {
+    "copyId": "B0071-C1",
+    "shelf": "F5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0071-C2",
+    "shelf": "B1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0071-C3",
+    "shelf": "F3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0072",
+  "isbn": "9781546273493",
+  "title": "The Broken Garden of Baner",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2021,
+  "price": 610,
+  "copies": [
+   {
+    "copyId": "B0072-C1",
+    "shelf": "F4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0072-C2",
+    "shelf": "E6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0073",
+  "isbn": "9782729779153",
+  "title": "The Last Market of Aundh",
+  "authors": [
+   {
+    "name": "Vivaan Shaikh"
+   },
+   {
+    "name": "Priya Shaikh"
+   },
+   {
+    "name": "Isha Nair"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2011,
+  "price": 320,
+  "copies": [
+   {
+    "copyId": "B0073-C1",
+    "shelf": "E1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0073-C2",
+    "shelf": "E1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0074",
+  "isbn": "9781530237739",
+  "title": "The Northern Archive",
+  "authors": [
+   {
+    "name": "Maria Reddy"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2024,
+  "price": 280,
+  "copies": [
+   {
+    "copyId": "B0074-C1",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0075",
+  "isbn": "9789859120732",
+  "title": "The Hidden Harbour of Baner",
+  "authors": [
+   {
+    "name": "Sai Iyer"
+   },
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 1974,
+  "price": 1090,
+  "copies": [
+   {
+    "copyId": "B0075-C1",
+    "shelf": "C1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0076",
+  "isbn": "9787254897495",
+  "title": "The Lost Kingdom",
+  "authors": [
+   {
+    "name": "Arjun Shaikh"
+   },
+   {
+    "name": "Diya Pawar"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2012,
+  "price": 930,
+  "copies": [
+   {
+    "copyId": "B0076-C1",
+    "shelf": "F5",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0077",
+  "isbn": "9786307097608",
+  "title": "The Northern Tide",
+  "authors": [
+   {
+    "name": "Zoya Das"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 1994,
+  "price": 1370,
+  "copies": [
+   {
+    "copyId": "B0077-C1",
+    "shelf": "D1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0077-C2",
+    "shelf": "C2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0077-C3",
+    "shelf": "A3",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0078",
+  "isbn": "9785816334877",
+  "title": "The Burning Tide",
+  "authors": [
+   {
+    "name": "Kavya Joshi"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2006,
+  "price": 890,
+  "copies": [
+   {
+    "copyId": "B0078-C1",
+    "shelf": "A6",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0078-C2",
+    "shelf": "A6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0079",
+  "isbn": "9786914857848",
+  "title": "The Crimson Market",
+  "authors": [
+   {
+    "name": "Rohan Rao"
+   },
+   {
+    "name": "Gurpreet Chavan"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2004,
+  "price": 1340,
+  "copies": [
+   {
+    "copyId": "B0079-C1",
+    "shelf": "F4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0080",
+  "isbn": "9789818637790",
+  "title": "The Last Promise of Baner",
+  "authors": [
+   {
+    "name": "Ishaan Mehta"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 1982,
+  "price": 1360,
+  "copies": [
+   {
+    "copyId": "B0080-C1",
+    "shelf": "A3",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0080-C2",
+    "shelf": "B1",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0080-C3",
+    "shelf": "E6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0080-C4",
+    "shelf": "A1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0081",
+  "isbn": "9783819671937",
+  "title": "The Distant Signal",
+  "authors": [
+   {
+    "name": "Aarav Das"
+   },
+   {
+    "name": "Joseph Kapoor"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2003,
+  "price": 610,
+  "copies": [
+   {
+    "copyId": "B0081-C1",
+    "shelf": "E5",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0082",
+  "isbn": "9789399046219",
+  "title": "The Hidden Archive of Kothrud",
+  "authors": [
+   {
+    "name": "Riya Gupta"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2003,
+  "price": "1430",
+  "copies": [
+   {
+    "copyId": "B0082-C1",
+    "shelf": "B2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0082-C2",
+    "shelf": "F5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0082-C3",
+    "shelf": "E5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0083",
+  "isbn": "9786732491439",
+  "title": "The Endless Letters of Hadapsar",
+  "authors": [
+   {
+    "name": "Lakshmi Menon"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2024,
+  "price": 540,
+  "copies": [
+   {
+    "copyId": "B0083-C1",
+    "shelf": "D2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0083-C2",
+    "shelf": "B1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0084",
+  "isbn": "9786219876094",
+  "title": "The Northern Signal of Shivajinagar",
+  "authors": [
+   {
+    "name": "Tanvi Kulkarni"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2023,
+  "price": 850,
+  "copies": [
+   {
+    "copyId": "B0084-C1",
+    "shelf": "B2",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0084-C2",
+    "shelf": "F1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0085",
+  "isbn": "9784399539365",
+  "title": "The Forgotten Tide",
+  "authors": [
+   {
+    "name": "Maria Fernandes"
+   },
+   {
+    "name": "Rohan Rao"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2020,
+  "price": 580,
+  "copies": [
+   {
+    "copyId": "B0085-C1",
+    "shelf": "A2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0085-C2",
+    "shelf": "C2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0086",
+  "isbn": "9782040632830",
+  "title": "The Silent Lantern",
+  "authors": [
+   {
+    "name": "Maria Fernandes"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2024,
+  "price": 1050,
+  "copies": [
+   {
+    "copyId": "B0086-C1",
+    "shelf": "F6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0086-C2",
+    "shelf": "C6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0086-C3",
+    "shelf": "A1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0087",
+  "isbn": "9781798732526",
+  "title": "The Golden Archive",
+  "authors": [
+   {
+    "name": "Isha Sharma"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2000,
+  "price": 680,
+  "copies": [
+   {
+    "copyId": "B0087-C1",
+    "shelf": "E4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0087-C2",
+    "shelf": "A2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0087-C3",
+    "shelf": "D3",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0088",
+  "isbn": "9784794061461",
+  "title": "The Golden Harbour of Wakad",
+  "authors": [
+   {
+    "name": "Gurpreet Kapoor"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2008,
+  "price": 530,
+  "copies": [
+   {
+    "copyId": "B0088-C1",
+    "shelf": "C6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0088-C2",
+    "shelf": "A2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0088-C3",
+    "shelf": "E6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0089",
+  "isbn": "9787912183724",
+  "title": "The Quiet Valley",
+  "authors": [
+   {
+    "name": "Zoya Kapoor"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2024,
+  "price": 1030,
+  "copies": [
+   {
+    "copyId": "B0089-C1",
+    "shelf": "A2",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0089-C2",
+    "shelf": "B5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0090",
+  "isbn": "9780838287903",
+  "title": "The Endless Kingdom of Hadapsar",
+  "authors": [
+   {
+    "name": "Isha Sharma"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2015,
+  "price": 1050,
+  "copies": [
+   {
+    "copyId": "B0090-C1",
+    "shelf": "C6",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0090-C2",
+    "shelf": "B1",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0090-C3",
+    "shelf": "D4",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0091",
+  "isbn": "9788645174133",
+  "title": "The Golden River of Baner",
+  "authors": [
+   {
+    "name": "Krishna Gupta"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 1998,
+  "price": 670,
+  "copies": [
+   {
+    "copyId": "B0091-C1",
+    "shelf": "B6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0091-C2",
+    "shelf": "C6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0092",
+  "isbn": "9780981721248",
+  "title": "The Golden Valley",
+  "authors": [
+   {
+    "name": "Arjun Gupta"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2004,
+  "price": 500,
+  "copies": [
+   {
+    "copyId": "B0092-C1",
+    "shelf": "E6",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0093",
+  "isbn": "9784771640511",
+  "title": "The Lost Kingdom of Kothrud",
+  "authors": [
+   {
+    "name": "Aadhya Nair"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2019,
+  "price": 1410,
+  "copies": [
+   {
+    "copyId": "B0093-C1",
+    "shelf": "A4",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0093-C2",
+    "shelf": "B1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0094",
+  "isbn": "9786974976527",
+  "title": "The Hidden Valley",
+  "authors": [
+   {
+    "name": "Diya Patil"
+   },
+   {
+    "name": "Isha Sharma"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2024,
+  "price": 1100,
+  "copies": [
+   {
+    "copyId": "B0094-C1",
+    "shelf": "A3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0094-C2",
+    "shelf": "B4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0095",
+  "isbn": "9785767262465",
+  "title": "The Last Letters",
+  "authors": [
+   {
+    "name": "Gurpreet Menon"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2006,
+  "price": 780,
+  "copies": [
+   {
+    "copyId": "B0095-C1",
+    "shelf": "A5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0095-C2",
+    "shelf": "C3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0095-C3",
+    "shelf": "A5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0095-C4",
+    "shelf": "D2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0096",
+  "isbn": "9782366945942",
+  "title": "The Paper Monsoon",
+  "authors": [
+   {
+    "name": "Tanvi Sharma"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2013,
+  "price": 180,
+  "copies": [
+   {
+    "copyId": "B0096-C1",
+    "shelf": "D6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0097",
+  "isbn": "9788350312684",
+  "title": "The Lost Valley",
+  "authors": [
+   {
+    "name": "Reyansh Deshpande"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2015,
+  "price": 350,
+  "copies": [
+   {
+    "copyId": "B0097-C1",
+    "shelf": "A4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0097-C2",
+    "shelf": "C5",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0098",
+  "isbn": "9789146867517",
+  "title": "The  Lost Market of Wakad  ",
+  "authors": [
+   {
+    "name": "Aarav Nair"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2012,
+  "price": 970,
+  "copies": [
+   {
+    "copyId": "B0098-C1",
+    "shelf": "E4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0099",
+  "isbn": "9782564539981",
+  "title": "The Distant Archive",
+  "authors": [
+   {
+    "name": "Rohan Deshpande"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2024,
+  "price": "₹470",
+  "copies": [
+   {
+    "copyId": "B0099-C1",
+    "shelf": "D1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0099-C2",
+    "shelf": "F4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0099-C3",
+    "shelf": "D1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0099-C4",
+    "shelf": "A1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0100",
+  "isbn": "9782712162269",
+  "title": "The Hidden Archive of Kharadi",
+  "authors": [
+   {
+    "name": "Arjun Gupta"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 1972,
+  "price": 150,
+  "copies": [
+   {
+    "copyId": "B0100-C1",
+    "shelf": "A1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0101",
+  "isbn": "9780863978845",
+  "title": "The Hollow Garden of Baner",
+  "authors": [
+   {
+    "name": "Saanvi Bhosale"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2011,
+  "price": 840,
+  "copies": [
+   {
+    "copyId": "B0101-C1",
+    "shelf": "F3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0101-C2",
+    "shelf": "A1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0102",
+  "isbn": "9787478775135",
+  "title": "The Forgotten Promise of Viman Nagar",
+  "authors": [
+   {
+    "name": "Saanvi Bhosale"
+   },
+   {
+    "name": "Kavya Deshpande"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2016,
+  "price": 550,
+  "copies": [
+   {
+    "copyId": "B0102-C1",
+    "shelf": "B1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0103",
+  "isbn": "9785512536384",
+  "title": "The Hollow Valley of Shivajinagar",
+  "authors": [
+   {
+    "name": "Tanvi Kulkarni"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2017,
+  "price": 940,
+  "copies": [
+   {
+    "copyId": "B0103-C1",
+    "shelf": "D4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0104",
+  "isbn": "9782876516281",
+  "title": "The Broken Kingdom",
+  "authors": [
+   {
+    "name": "Maria Mehta"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2014,
+  "price": 1140,
+  "copies": [
+   {
+    "copyId": "B0104-C1",
+    "shelf": "F5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0104-C2",
+    "shelf": "B2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0104-C3",
+    "shelf": "C5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0105",
+  "isbn": "9785406232958",
+  "title": "The Last Tide",
+  "authors": [
+   {
+    "name": "Reyansh Bhosale"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 1976,
+  "price": 540,
+  "copies": [
+   {
+    "copyId": "B0105-C1",
+    "shelf": "F3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0105-C2",
+    "shelf": "E4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0106",
+  "isbn": "9784514435541",
+  "title": "The Hidden Kingdom",
+  "authors": [
+   {
+    "name": "Maria Fernandes"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2022,
+  "price": 1480,
+  "copies": [
+   {
+    "copyId": "B0106-C1",
+    "shelf": "C1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0107",
+  "isbn": "9789194367144",
+  "title": "The Endless Kingdom of Baner",
+  "authors": [
+   {
+    "name": "Vivaan Shaikh"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2017,
+  "price": 230,
+  "copies": [
+   {
+    "copyId": "B0107-C1",
+    "shelf": "C5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0107-C2",
+    "shelf": "C2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0107-C3",
+    "shelf": "A6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0107-C4",
+    "shelf": "B2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0108",
+  "isbn": "9782141588845",
+  "title": "The Silent Harbour",
+  "authors": [
+   {
+    "name": "Neha Pawar"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 1999,
+  "price": 1260,
+  "copies": [
+   {
+    "copyId": "B0108-C1",
+    "shelf": "F1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0109",
+  "isbn": "9789450414629",
+  "title": "The Crimson Valley of Baner",
+  "authors": [
+   {
+    "name": "Riya Kapoor"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2007,
+  "price": 500,
+  "copies": [
+   {
+    "copyId": "B0109-C1",
+    "shelf": "F2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0110",
+  "isbn": "9780701147815",
+  "title": "The Golden River",
+  "authors": [
+   {
+    "name": "Zoya Mehta"
+   },
+   {
+    "name": "Vivaan Kulkarni"
+   }
+  ],
+  "genre": "SciFi",
+  "publishedYear": 2020,
+  "price": 340,
+  "copies": [
+   {
+    "copyId": "B0110-C1",
+    "shelf": "F6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0111",
+  "isbn": "9780658218019",
+  "title": "The Crimson Orbit of Wakad",
+  "authors": [
+   {
+    "name": "Reyansh Deshpande"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 1964,
+  "price": 830,
+  "copies": [
+   {
+    "copyId": "B0111-C1",
+    "shelf": "B4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0112",
+  "isbn": "9784240319566",
+  "title": "The Endless Lantern",
+  "authors": [
+   {
+    "name": "Aarav Nair"
+   },
+   {
+    "name": "Kavya Joshi"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2008,
+  "price": 1050,
+  "copies": [
+   {
+    "copyId": "B0112-C1",
+    "shelf": "C3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0112-C2",
+    "shelf": "E1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0113",
+  "isbn": "9780382441851",
+  "title": "The Paper Monsoon of Aundh",
+  "authors": [
+   {
+    "name": "Diya Pawar"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 1964,
+  "price": 1480,
+  "copies": [
+   {
+    "copyId": "B0113-C1",
+    "shelf": "A3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0114",
+  "isbn": "9786834580369",
+  "title": "The Forgotten Garden",
+  "authors": [
+   {
+    "name": "Aditya Shaikh"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2007,
+  "price": 240,
+  "copies": [
+   {
+    "copyId": "B0114-C1",
+    "shelf": "F2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0114-C2",
+    "shelf": "F5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0114-C3",
+    "shelf": "D5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0114-C4",
+    "shelf": "F3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0115",
+  "isbn": "9781358522864",
+  "title": "The Broken Orbit of Aundh",
+  "authors": [
+   {
+    "name": "Neha Kulkarni"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2008,
+  "price": 240,
+  "copies": [
+   {
+    "copyId": "B0115-C1",
+    "shelf": "E4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0115-C2",
+    "shelf": "D3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0115-C3",
+    "shelf": "C2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0116",
+  "isbn": "9785246826126",
+  "title": "The Paper Promise",
+  "authors": [
+   {
+    "name": "Diya Kulkarni"
+   }
+  ],
+  "genre": "Kids",
+  "publishedYear": 2024,
+  "price": 740,
+  "copies": [
+   {
+    "copyId": "B0116-C1",
+    "shelf": "B3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0117",
+  "isbn": "9789204144888",
+  "title": "The Paper Valley of Kothrud",
+  "authors": [
+   {
+    "name": "Isha Sharma"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2020,
+  "price": 1210,
+  "copies": [
+   {
+    "copyId": "B0117-C1",
+    "shelf": "E4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0117-C2",
+    "shelf": "D6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0118",
+  "isbn": "9780340232705",
+  "title": "The Hollow Archive",
+  "authors": [
+   {
+    "name": "Ishaan Joshi"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2019,
+  "price": 1390,
+  "copies": [
+   {
+    "copyId": "B0118-C1",
+    "shelf": "A5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0118-C2",
+    "shelf": "B1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0118-C3",
+    "shelf": "E1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0118-C4",
+    "shelf": "E3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0119",
+  "isbn": "9782675359393",
+  "title": "The Forgotten Monsoon of Aundh",
+  "authors": [
+   {
+    "name": "Tanvi Sharma"
+   },
+   {
+    "name": "Sneha Bhosale"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2010,
+  "price": "₹510",
+  "copies": [
+   {
+    "copyId": "B0119-C1",
+    "shelf": "F4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0119-C2",
+    "shelf": "A2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0120",
+  "isbn": "9785492982133",
+  "title": "The Crimson Signal",
+  "authors": [
+   {
+    "name": "Zoya Das"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 1980,
+  "price": 470,
+  "copies": [
+   {
+    "copyId": "B0120-C1",
+    "shelf": "C3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0120-C2",
+    "shelf": "A1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0121",
+  "isbn": "9783142423852",
+  "title": "The Hidden Machine of Viman Nagar",
+  "authors": [
+   {
+    "name": "Vivaan Kapoor"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2019,
+  "price": 820,
+  "copies": [
+   {
+    "copyId": "B0121-C1",
+    "shelf": "D5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0121-C2",
+    "shelf": "D4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0121-C3",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0122",
+  "isbn": "9789971553326",
+  "title": "The Paper Archive",
+  "authors": [
+   {
+    "name": "Ananya Bhosale"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2023,
+  "price": -1480,
+  "copies": [
+   {
+    "copyId": "B0122-C1",
+    "shelf": "F5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0122-C2",
+    "shelf": "F3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0122-C3",
+    "shelf": "A5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0122-C4",
+    "shelf": "E2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0123",
+  "isbn": "9789642322251",
+  "title": "The Lost Machine of Wakad",
+  "authors": [
+   {
+    "name": "Zoya Mehta"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2009,
+  "price": 440,
+  "copies": [
+   {
+    "copyId": "B0123-C1",
+    "shelf": "D5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0123-C2",
+    "shelf": "B1",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0124",
+  "isbn": "9784595864414",
+  "title": "The Crimson Kingdom",
+  "authors": [
+   {
+    "name": "Aarav Nair"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 1961,
+  "price": 1430,
+  "copies": [
+   {
+    "copyId": "B0124-C1",
+    "shelf": "A4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0124-C2",
+    "shelf": "B2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0125",
+  "isbn": "9780348767155",
+  "title": "The Paper Machine",
+  "authors": [
+   {
+    "name": "Aarav Nair"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 1981,
+  "price": 260,
+  "copies": [
+   {
+    "copyId": "B0125-C1",
+    "shelf": "B6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0125-C2",
+    "shelf": "B6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0126",
+  "isbn": "9781408798195",
+  "title": "The  Endless Archive of Kharadi  ",
+  "authors": [
+   {
+    "name": "Gurpreet Sharma"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2007,
+  "price": 870,
+  "copies": [
+   {
+    "copyId": "B0126-C1",
+    "shelf": "D5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0127",
+  "isbn": "9789367213360",
+  "title": "The Broken Compass of Kharadi",
+  "authors": [
+   {
+    "name": "Neha Sharma"
+   },
+   {
+    "name": "Farhan Mehta"
+   },
+   {
+    "name": "Isha Joshi"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 1967,
+  "price": 1130,
+  "copies": [
+   {
+    "copyId": "B0127-C1",
+    "shelf": "A5",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0128",
+  "isbn": "9782687251319",
+  "title": "The Crimson Signal of Aundh",
+  "authors": [
+   {
+    "name": "Rohan Sharma"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2001,
+  "price": 1120,
+  "copies": [
+   {
+    "copyId": "B0128-C1",
+    "shelf": "F2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0129",
+  "isbn": "9788801072617",
+  "title": "The Silent River",
+  "authors": [
+   {
+    "name": "Sai Reddy"
+   },
+   {
+    "name": "Zoya Mehta"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2003,
+  "price": 1150,
+  "copies": [
+   {
+    "copyId": "B0129-C1",
+    "shelf": "F2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0130",
+  "isbn": "9788495376619",
+  "title": "The Endless Harbour",
+  "authors": [
+   {
+    "name": "Arjun Shaikh"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 1985,
+  "price": 440,
+  "copies": [
+   {
+    "copyId": "B0130-C1",
+    "shelf": "A3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0131",
+  "isbn": "9786315180156",
+  "title": "The Endless Monsoon",
+  "authors": [
+   {
+    "name": "Priya Shaikh"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 1957,
+  "price": 340,
+  "copies": [
+   {
+    "copyId": "B0131-C1",
+    "shelf": "F4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0131-C2",
+    "shelf": "B5",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0132",
+  "isbn": "9785881633226",
+  "title": "The Burning Orbit of Kothrud",
+  "authors": [
+   {
+    "name": "Rohan Gupta"
+   }
+  ],
+  "genre": "Self Help",
+  "publishedYear": 2021,
+  "price": 280,
+  "copies": [
+   {
+    "copyId": "B0132-C1",
+    "shelf": "D5",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0132-C2",
+    "shelf": "B2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0133",
+  "isbn": "9780694414345",
+  "title": "The Endless River of Hadapsar",
+  "authors": [
+   {
+    "name": "Diya Fernandes"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2010,
+  "price": 1130,
+  "copies": [
+   {
+    "copyId": "B0133-C1",
+    "shelf": "F3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0133-C2",
+    "shelf": "E4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0133-C3",
+    "shelf": "B3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0134",
+  "isbn": "9783541899791",
+  "title": "The Forgotten Machine",
+  "authors": [
+   {
+    "name": "Aditya Shaikh"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2022,
+  "price": 560,
+  "copies": [
+   {
+    "copyId": "B0134-C1",
+    "shelf": "F4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0135",
+  "isbn": "9787032984560",
+  "title": "The Golden Machine",
+  "authors": [
+   {
+    "name": "Joseph Kapoor"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 1986,
+  "price": "Rs. 340",
+  "copies": [
+   {
+    "copyId": "B0135-C1",
+    "shelf": "B3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0136",
+  "isbn": "9788863165425",
+  "title": "The Last Signal",
+  "authors": [
+   {
+    "name": "Gurpreet Menon"
+   },
+   {
+    "name": "Diya Gupta"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 1972,
+  "price": 890,
+  "copies": [
+   {
+    "copyId": "B0136-C1",
+    "shelf": "D1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0136-C2",
+    "shelf": "E2",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0136-C3",
+    "shelf": "D1",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0137",
+  "isbn": "9785132901104",
+  "title": "The Golden Archive (Signed First Edition)",
+  "authors": [
+   {
+    "name": "Sai Iyer"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 1958,
+  "price": 18500,
+  "copies": [
+   {
+    "copyId": "B0137-C1",
+    "shelf": "F4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0138",
+  "isbn": "9783587628157",
+  "title": "The Quiet Archive",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2019,
+  "price": 630,
+  "copies": [
+   {
+    "copyId": "B0138-C1",
+    "shelf": "F6",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0139",
+  "isbn": "9786999774979",
+  "title": "The Northern Garden",
+  "authors": [
+   {
+    "name": "Neha Sharma"
+   },
+   {
+    "name": "Ishaan Joshi"
+   },
+   {
+    "name": "Gurpreet Kapoor"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 1950,
+  "price": 800,
+  "copies": [
+   {
+    "copyId": "B0139-C1",
+    "shelf": "C5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0139-C2",
+    "shelf": "A3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0140",
+  "isbn": "9789352943777",
+  "title": "The Silent Archive of Hadapsar",
+  "authors": [
+   {
+    "name": "Gurpreet Sharma"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 1962,
+  "price": 1390,
+  "copies": [
+   {
+    "copyId": "B0140-C1",
+    "shelf": "F4",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0140-C2",
+    "shelf": "D3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0141",
+  "isbn": "9780859538862",
+  "title": "The Hidden Harbour of Hadapsar",
+  "authors": [
+   {
+    "name": "Diya Fernandes"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2023,
+  "price": 650,
+  "copies": [
+   {
+    "copyId": "B0141-C1",
+    "shelf": "B5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0142",
+  "isbn": "9782523956477",
+  "title": "The Broken River",
+  "authors": [
+   {
+    "name": "Saanvi Bhosale"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2001,
+  "price": "₹680",
+  "copies": [
+   {
+    "copyId": "B0142-C1",
+    "shelf": "E6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0142-C2",
+    "shelf": "E4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0143",
+  "isbn": "9787108549013",
+  "title": "The Last Archive",
+  "authors": [
+   {
+    "name": "Neha Pawar"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2006,
+  "price": 180,
+  "copies": [
+   {
+    "copyId": "B0143-C1",
+    "shelf": "B2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0143-C2",
+    "shelf": "C6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0144",
+  "isbn": "9783404972418",
+  "title": "The Winter Harbour",
+  "authors": [
+   {
+    "name": "Suresh Deshpande"
+   },
+   {
+    "name": "Joseph Kapoor"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2011,
+  "price": 790,
+  "copies": [
+   {
+    "copyId": "B0144-C1",
+    "shelf": "C6",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0144-C2",
+    "shelf": "F6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0145",
+  "isbn": "9786413819095",
+  "title": "The Winter Compass",
+  "authors": [
+   {
+    "name": "Neha Pawar"
+   },
+   {
+    "name": "Sneha Pawar"
+   },
+   {
+    "name": "Amit Iyer"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2000,
+  "price": 700,
+  "copies": [
+   {
+    "copyId": "B0145-C1",
+    "shelf": "C6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0145-C2",
+    "shelf": "D6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0146",
+  "isbn": "9781433677052",
+  "title": "The  Quiet Archive of Wakad  ",
+  "authors": [
+   {
+    "name": "Saanvi Mehta"
+   },
+   {
+    "name": "Reyansh Pawar"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 1978,
+  "price": 160,
+  "copies": [
+   {
+    "copyId": "B0146-C1",
+    "shelf": "B6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0146-C2",
+    "shelf": "E5",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0147",
+  "isbn": "9786924794669",
+  "title": "The Winter Tide",
+  "authors": [
+   {
+    "name": "Rohan Sharma"
+   }
+  ],
+  "genre": "Self Help",
+  "publishedYear": 1974,
+  "price": 620,
+  "copies": [
+   {
+    "copyId": "B0147-C1",
+    "shelf": "D5",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0147-C2",
+    "shelf": "B2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0148",
+  "isbn": "9780906000519",
+  "title": "The Silent Monsoon of Kothrud",
+  "authors": [
+   {
+    "name": "Aarav Nair"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2031,
+  "price": 1260,
+  "copies": [
+   {
+    "copyId": "B0148-C1",
+    "shelf": "C3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0148-C2",
+    "shelf": "F3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0149",
+  "isbn": "9785000241844",
+  "title": "The Last Compass of Shivajinagar",
+  "authors": [
+   {
+    "name": "Sai Pawar"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2014,
+  "price": 1430,
+  "copies": [
+   {
+    "copyId": "B0149-C1",
+    "shelf": "A4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0149-C2",
+    "shelf": "F1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0150",
+  "isbn": "9786859168917",
+  "title": "The Quiet Harbour",
+  "authors": [
+   {
+    "name": "Lakshmi Menon"
+   },
+   {
+    "name": "Aarav Nair"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2003,
+  "price": 310,
+  "copies": [
+   {
+    "copyId": "B0150-C1",
+    "shelf": "E3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0150-C2",
+    "shelf": "E4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0150-C3",
+    "shelf": "D4",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0151",
+  "isbn": "9783983079553",
+  "title": "The Crimson Compass",
+  "authors": [
+   {
+    "name": "Kavya Patil"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2016,
+  "price": 1250,
+  "copies": [
+   {
+    "copyId": "B0151-C1",
+    "shelf": "B5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0151-C2",
+    "shelf": "C1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0151-C3",
+    "shelf": "B1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0152",
+  "isbn": "9780567962843",
+  "title": "The  Burning Orbit of Shivajinagar  ",
+  "authors": [
+   {
+    "name": "Maria Mehta"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2007,
+  "price": 390,
+  "copies": [
+   {
+    "copyId": "B0152-C1",
+    "shelf": "B3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0153",
+  "isbn": "9781147800456",
+  "title": "The Lost Valley of Baner",
+  "authors": [
+   {
+    "name": "Aditya Shaikh"
+   }
+  ],
+  "genre": "technology",
+  "publishedYear": 2019,
+  "price": 400,
+  "copies": [
+   {
+    "copyId": "B0153-C1",
+    "shelf": "E3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0154",
+  "isbn": "9787796374959",
+  "title": "The Broken Archive of Shivajinagar",
+  "authors": [
+   {
+    "name": "Rohan Deshpande"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2015,
+  "price": 160,
+  "copies": [
+   {
+    "copyId": "B0154-C1",
+    "shelf": "A5",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0154-C2",
+    "shelf": "E3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0154-C3",
+    "shelf": "B6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0154-C4",
+    "shelf": "E5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0155",
+  "isbn": "9785541560145",
+  "title": "The Last Orbit of Viman Nagar",
+  "authors": [
+   {
+    "name": "Reyansh Deshpande"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2022,
+  "price": 1490,
+  "copies": [
+   {
+    "copyId": "B0155-C1",
+    "shelf": "D4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0156",
+  "isbn": "9785198403895",
+  "title": "The Golden Garden of Aundh",
+  "authors": [
+   {
+    "name": "Ananya Bhosale"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 1950,
+  "price": 190,
+  "copies": [
+   {
+    "copyId": "B0156-C1",
+    "shelf": "D4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0156-C2",
+    "shelf": "A6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0157",
+  "isbn": "9788659400501",
+  "title": "The Hidden Signal of Aundh",
+  "authors": [
+   {
+    "name": "Sneha Bhosale"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2005,
+  "price": "760",
+  "copies": [
+   {
+    "copyId": "B0157-C1",
+    "shelf": "A2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0158",
+  "isbn": "9783482528729",
+  "title": "The Broken Compass of Wakad",
+  "authors": [
+   {
+    "name": "Suresh Bhosale"
+   },
+   {
+    "name": "Diya Patil"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2004,
+  "price": 890,
+  "copies": [
+   {
+    "copyId": "B0158-C1",
+    "shelf": "D6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0158-C2",
+    "shelf": "C6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0158-C3",
+    "shelf": "D1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0158-C4",
+    "shelf": "D6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0159",
+  "isbn": "9787551301909",
+  "title": "The Winter Orbit",
+  "authors": [
+   {
+    "name": "Reyansh Bhosale"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2017,
+  "price": 1220,
+  "copies": [
+   {
+    "copyId": "B0159-C1",
+    "shelf": "A4",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0159-C2",
+    "shelf": "E1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0160",
+  "isbn": "9787736519662",
+  "title": "The Crimson Letters of Baner",
+  "authors": [
+   {
+    "name": "Gurpreet Kapoor"
+   },
+   {
+    "name": "Aditya Shaikh"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2015,
+  "price": 150,
+  "copies": [
+   {
+    "copyId": "B0160-C1",
+    "shelf": "B5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0160-C2",
+    "shelf": "F6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0161",
+  "isbn": "9788822091215",
+  "title": "The Silent Market",
+  "authors": [
+   {
+    "name": "Zoya Das"
+   },
+   {
+    "name": "Ishaan Joshi"
+   },
+   {
+    "name": "Arjun Gupta"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 1982,
+  "price": 850,
+  "copies": [
+   {
+    "copyId": "B0161-C1",
+    "shelf": "F6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0161-C2",
+    "shelf": "E5",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0161-C3",
+    "shelf": "E1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0162",
+  "isbn": "9781346392608",
+  "title": "The Northern Harbour of Aundh",
+  "authors": [
+   {
+    "name": "Sneha Pawar"
+   },
+   {
+    "name": "Reyansh Bhosale"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 1964,
+  "price": 1250,
+  "copies": [
+   {
+    "copyId": "B0162-C1",
+    "shelf": "F6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0162-C2",
+    "shelf": "C1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0162-C3",
+    "shelf": "D1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0163",
+  "isbn": "9788361441830",
+  "title": "The Distant River",
+  "authors": [
+   {
+    "name": "Lakshmi Menon"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2005,
+  "price": 460,
+  "copies": [
+   {
+    "copyId": "B0163-C1",
+    "shelf": "D1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0163-C2",
+    "shelf": "D3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0164",
+  "isbn": "9780659099235",
+  "title": "The Paper River of Kothrud",
+  "authors": [
+   {
+    "name": "Vivaan Kapoor"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 1981,
+  "price": 680,
+  "copies": [
+   {
+    "copyId": "B0164-C1",
+    "shelf": "B3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0165",
+  "isbn": "9782546278570",
+  "title": "The Distant Harbour of Kharadi",
+  "authors": [
+   {
+    "name": "Gurpreet Chavan"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 1967,
+  "price": "₹1300",
+  "copies": [
+   {
+    "copyId": "B0165-C1",
+    "shelf": "F2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0165-C2",
+    "shelf": "D2",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0165-C3",
+    "shelf": "F5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0166",
+  "isbn": "9782187371982",
+  "title": "The Last Orbit",
+  "authors": [
+   {
+    "name": "Gurpreet Chavan"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2014,
+  "price": 470,
+  "copies": [
+   {
+    "copyId": "B0166-C1",
+    "shelf": "F4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0166-C2",
+    "shelf": "C3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0166-C3",
+    "shelf": "B6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0167",
+  "isbn": "9784915766619",
+  "title": "The Hidden Harbour",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   },
+   {
+    "name": "Zoya Das"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2018,
+  "price": 1400,
+  "copies": [
+   {
+    "copyId": "B0167-C1",
+    "shelf": "B5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0167-C2",
+    "shelf": "D1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0167-C3",
+    "shelf": "B3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0167-C4",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0168",
+  "isbn": "9782239918585",
+  "title": "The Silent Letters of Kothrud",
+  "authors": [
+   {
+    "name": "Gurpreet Chavan"
+   },
+   {
+    "name": "Priya Kapoor"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2009,
+  "price": 930,
+  "copies": [
+   {
+    "copyId": "B0168-C1",
+    "shelf": "C2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0169",
+  "isbn": "9785827428107",
+  "title": "The Lost Garden",
+  "authors": [
+   {
+    "name": "Sneha Pawar"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2009,
+  "price": 1320,
+  "copies": [
+   {
+    "copyId": "B0169-C1",
+    "shelf": "E6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0169-C2",
+    "shelf": "F6",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0170",
+  "isbn": "9784284233187",
+  "title": "The Crimson Orbit of Viman Nagar",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   },
+   {
+    "name": "Aarav Nair"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2002,
+  "price": 1060,
+  "copies": [
+   {
+    "copyId": "B0170-C1",
+    "shelf": "B2",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0170-C2",
+    "shelf": "E2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0171",
+  "isbn": "9780907861751",
+  "title": "The Broken Tide of Baner",
+  "authors": [
+   {
+    "name": "Priya Shaikh"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2014,
+  "price": 220,
+  "copies": [
+   {
+    "copyId": "B0171-C1",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0172",
+  "isbn": "9788188859740",
+  "title": "The Endless Garden",
+  "authors": [
+   {
+    "name": "Sneha Kulkarni"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 1982,
+  "price": 1060,
+  "copies": [
+   {
+    "copyId": "B0172-C1",
+    "shelf": "E2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0173",
+  "isbn": "9789817364932",
+  "title": "The Broken Letters",
+  "authors": [
+   {
+    "name": "Isha Nair"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2021,
+  "price": 390,
+  "copies": [
+   {
+    "copyId": "B0173-C1",
+    "shelf": "E5",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0174",
+  "isbn": "9786796761790",
+  "title": "The Silent Orbit of Shivajinagar",
+  "authors": [
+   {
+    "name": "Farhan Mehta"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2008,
+  "price": 150,
+  "copies": [
+   {
+    "copyId": "B0174-C1",
+    "shelf": "E5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0174-C2",
+    "shelf": "E1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0175",
+  "isbn": "9785125027439",
+  "title": "The Forgotten River of Viman Nagar",
+  "authors": [
+   {
+    "name": "Farhan Mehta"
+   }
+  ],
+  "genre": "History",
+  "publishedYear": 2017,
+  "price": 810,
+  "copies": [
+   {
+    "copyId": "B0175-C1",
+    "shelf": "E3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0175-C2",
+    "shelf": "B4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0176",
+  "isbn": "9789918290871",
+  "title": "The Hollow Tide",
+  "authors": [
+   {
+    "name": "Aarav Nair"
+   },
+   {
+    "name": "Rohan Rao"
+   }
+  ],
+  "genre": "Children",
+  "publishedYear": 2001,
+  "price": 220,
+  "copies": [
+   {
+    "copyId": "B0176-C1",
+    "shelf": "D3",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0177",
+  "isbn": "9785022772906",
+  "title": "The Burning Tide of Kothrud",
+  "authors": [
+   {
+    "name": "Rohan Rao"
+   },
+   {
+    "name": "Isha Sharma"
+   }
+  ],
+  "genre": "Fiction",
+  "publishedYear": 2016,
+  "price": 1350,
+  "copies": [
+   {
+    "copyId": "B0177-C1",
+    "shelf": "D2",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0178",
+  "isbn": "9789111841597",
+  "title": "The Endless Letters",
+  "authors": [
+   {
+    "name": "Neha Kulkarni"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2012,
+  "price": 980,
+  "copies": [
+   {
+    "copyId": "B0178-C1",
+    "shelf": "B5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0179",
+  "isbn": "9786492298378",
+  "title": "The Golden Tide of Shivajinagar",
+  "authors": [
+   {
+    "name": "Rohan Gupta"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2009,
+  "price": 420,
+  "copies": [
+   {
+    "copyId": "B0179-C1",
+    "shelf": "E2",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0180",
+  "isbn": "9780605954908",
+  "title": "The Paper Lantern",
+  "authors": [
+   {
+    "name": "Reyansh Pawar"
+   }
+  ],
+  "genre": "Self Help",
+  "publishedYear": 1992,
+  "price": 1480,
+  "copies": [
+   {
+    "copyId": "B0180-C1",
+    "shelf": "E2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0181",
+  "isbn": "9789280487879",
+  "title": "The Hidden Compass of Viman Nagar",
+  "authors": [
+   {
+    "name": "Zoya Pawar"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2021,
+  "price": 1350,
+  "copies": [
+   {
+    "copyId": "B0181-C1",
+    "shelf": "D5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0181-C2",
+    "shelf": "E1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0182",
+  "isbn": "9782942174896",
+  "title": "The Winter Tide of Baner",
+  "authors": [
+   {
+    "name": "Sneha Fernandes"
+   },
+   {
+    "name": "Gurpreet Menon"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2019,
+  "price": 870,
+  "copies": [
+   {
+    "copyId": "B0182-C1",
+    "shelf": "F3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0183",
+  "isbn": "9783470834900",
+  "title": "The Burning Letters of Hadapsar",
+  "authors": [
+   {
+    "name": "Aadhya Nair"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2020,
+  "price": 590,
+  "copies": [
+   {
+    "copyId": "B0183-C1",
+    "shelf": "F3",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0183-C2",
+    "shelf": "F1",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0183-C3",
+    "shelf": "D1",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0183-C4",
+    "shelf": "E6",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0184",
+  "isbn": "9784040377087",
+  "title": "The Crimson River",
+  "authors": [
+   {
+    "name": "Krishna Fernandes"
+   },
+   {
+    "name": "Lakshmi Pawar"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2014,
+  "price": 1210,
+  "copies": [
+   {
+    "copyId": "B0184-C1",
+    "shelf": "F1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0184-C2",
+    "shelf": "C2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0184-C3",
+    "shelf": "C4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0185",
+  "isbn": "9781874621430",
+  "title": "The Paper Market",
+  "authors": [
+   {
+    "name": "Suresh Deshpande"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2021,
+  "price": 840,
+  "copies": [
+   {
+    "copyId": "B0185-C1",
+    "shelf": "E4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0185-C2",
+    "shelf": "B1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0185-C3",
+    "shelf": "A4",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0185-C4",
+    "shelf": "D1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0186",
+  "isbn": "9787630974512",
+  "title": "The Quiet Market of Hadapsar",
+  "authors": [
+   {
+    "name": "Ishaan Mehta"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2012,
+  "price": 470,
+  "copies": [
+   {
+    "copyId": "B0186-C1",
+    "shelf": "D4",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0187",
+  "isbn": "9789468240500",
+  "title": "The Silent Machine of Viman Nagar",
+  "authors": [
+   {
+    "name": "Reyansh Pawar"
+   }
+  ],
+  "genre": "Self-Help",
+  "publishedYear": 2007,
+  "price": 380,
+  "copies": [
+   {
+    "copyId": "B0187-C1",
+    "shelf": "C6",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0188",
+  "isbn": "9782141917263",
+  "title": "The Endless Signal",
+  "authors": [
+   {
+    "name": "Saanvi Mehta"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2002,
+  "price": 1450,
+  "copies": [
+   {
+    "copyId": "B0188-C1",
+    "shelf": "A4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0188-C2",
+    "shelf": "A4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0189",
+  "isbn": "9782443824719",
+  "title": "The Distant Valley",
+  "authors": [
+   {
+    "name": "Reyansh Fernandes"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 1979,
+  "price": 430,
+  "copies": [
+   {
+    "copyId": "B0189-C1",
+    "shelf": "B5",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0190",
+  "isbn": "9785245091082",
+  "title": "The Golden Orbit",
+  "authors": [
+   {
+    "name": "Maria Reddy"
+   }
+  ],
+  "genre": "Tech",
+  "publishedYear": 1982,
+  "price": 150,
+  "copies": [
+   {
+    "copyId": "B0190-C1",
+    "shelf": "F5",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0190-C2",
+    "shelf": "E4",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0190-C3",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0191",
+  "isbn": "9788903360100",
+  "title": "The Golden Archive of Baner",
+  "authors": [
+   {
+    "name": "Tanvi Sharma"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2018,
+  "price": 860,
+  "copies": [
+   {
+    "copyId": "B0191-C1",
+    "shelf": "E2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0191-C2",
+    "shelf": "B3",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0192",
+  "isbn": "9781431690572",
+  "title": "The Burning River",
+  "authors": [
+   {
+    "name": "Amit Das"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2022,
+  "price": 670,
+  "copies": [
+   {
+    "copyId": "B0192-C1",
+    "shelf": "C3",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0192-C2",
+    "shelf": "B6",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0192-C3",
+    "shelf": "A2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0193",
+  "isbn": "9780130548733",
+  "title": "The Distant Valley of Aundh",
+  "authors": [
+   {
+    "name": "Kavya Patil"
+   }
+  ],
+  "genre": "Poetry",
+  "publishedYear": 2020,
+  "price": 790,
+  "copies": [
+   {
+    "copyId": "B0193-C1",
+    "shelf": "C4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0194",
+  "isbn": "9783079467875",
+  "title": "The Golden Valley of Kharadi",
+  "authors": [
+   {
+    "name": "Reyansh Deshpande"
+   },
+   {
+    "name": "Rohan Nair"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2016,
+  "price": 920,
+  "copies": [
+   {
+    "copyId": "B0194-C1",
+    "shelf": "A5",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0195",
+  "isbn": "9788018862438",
+  "title": "The Distant Promise of Baner",
+  "authors": [
+   {
+    "name": "Joseph Joshi"
+   },
+   {
+    "name": "Sneha Kulkarni"
+   },
+   {
+    "name": "Sneha Bhosale"
+   }
+  ],
+  "genre": "Science",
+  "publishedYear": 2002,
+  "price": 220,
+  "copies": [
+   {
+    "copyId": "B0195-C1",
+    "shelf": "D1",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0195-C2",
+    "shelf": "A4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0196",
+  "isbn": "9782767959081",
+  "title": "The Hollow Signal",
+  "authors": [
+   {
+    "name": "Amit Das"
+   },
+   {
+    "name": "Kavya Joshi"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2019,
+  "price": 610,
+  "copies": [
+   {
+    "copyId": "B0196-C1",
+    "shelf": "E6",
+    "condition": "worn"
+   }
+  ]
+ },
+ {
+  "_id": "B0197",
+  "isbn": "9780354294850",
+  "title": "The Endless Market",
+  "authors": [
+   {
+    "name": "Sai Chavan"
+   }
+  ],
+  "genre": "Biography",
+  "publishedYear": 2023,
+  "price": 830,
+  "copies": [
+   {
+    "copyId": "B0197-C1",
+    "shelf": "B2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0197-C2",
+    "shelf": "B1",
+    "condition": "fair"
+   }
+  ]
+ },
+ {
+  "_id": "B0198",
+  "isbn": "9785888494035",
+  "title": "The Burning Orbit",
+  "authors": [
+   {
+    "name": "Neha Kulkarni"
+   },
+   {
+    "name": "Saanvi Bhosale"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2021,
+  "price": 1370,
+  "copies": [
+   {
+    "copyId": "B0198-C1",
+    "shelf": "C2",
+    "condition": "good"
+   },
+   {
+    "copyId": "B0198-C2",
+    "shelf": "C2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0198-C3",
+    "shelf": "C2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0199",
+  "isbn": "9786946090855",
+  "title": "The Burning Market of Baner",
+  "authors": [
+   {
+    "name": "Reyansh Deshpande"
+   },
+   {
+    "name": "Tanvi Fernandes"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2002,
+  "price": 1440,
+  "copies": [
+   {
+    "copyId": "B0199-C1",
+    "shelf": "A1",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0200",
+  "isbn": "9789654052931",
+  "title": "The Golden Lantern of Kharadi",
+  "authors": [
+   {
+    "name": "Sneha Kulkarni"
+   }
+  ],
+  "genre": "Mystery",
+  "publishedYear": 2020,
+  "price": 1120,
+  "copies": [
+   {
+    "copyId": "B0200-C1",
+    "shelf": "F6",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0200-C2",
+    "shelf": "A2",
+    "condition": "fair"
+   },
+   {
+    "copyId": "B0200-C3",
+    "shelf": "C3",
+    "condition": "worn"
+   },
+   {
+    "copyId": "B0200-C4",
+    "shelf": "A4",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0201",
+  "isbn": "9782921880763",
+  "title": "THE QUIET MONSOON",
+  "authors": [
+   {
+    "name": "Suresh Bhosale"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 2000,
+  "price": 760,
+  "copies": [
+   {
+    "copyId": "B0201-C1",
+    "shelf": "C2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0202",
+  "isbn": "9785444754399",
+  "title": "The Hidden Lantern of Aundh ",
+  "authors": [
+   {
+    "name": "Reyansh Fernandes"
+   }
+  ],
+  "genre": "Science Fiction",
+  "publishedYear": 1987,
+  "price": 1210,
+  "copies": [
+   {
+    "copyId": "B0202-C1",
+    "shelf": "C2",
+    "condition": "good"
+   }
+  ]
+ },
+ {
+  "_id": "B0203",
+  "isbn": "9782561043801",
+  "title": "THE FORGOTTEN MARKET OF SHIVAJINAGAR",
+  "authors": [
+   {
+    "name": "Vivaan Kapoor"
+   }
+  ],
+  "genre": "Technology",
+  "publishedYear": 2020,
+  "price": 1500,
+  "copies": [
+   {
+    "copyId": "B0203-C1",
+    "shelf": "C5",
+    "condition": "good"
+   }
+  ]
+ }
+]

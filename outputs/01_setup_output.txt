@@ -1,0 +1,11 @@
+Collections and document counts
+  raw_members      156
+  raw_books        203
+  raw_loans        1110
+  members          150
+  books            200
+  loans            1089
+  loans_rejected   11
+
+Trying to insert an invalid loan (status "Returned", negative fine, date as text):
+  REJECTED by validator -> 121 : Document failed validation
